@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>孫震校長的著作《等閒識得東風面：當亞當．史密斯遇見孔子》</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Iansui&display=swap" />
+<style>
+  :root{
+    --scale:1.18;
+    --content-max:860px;
+    --bg:#fdfcf9;
+    --surface:#ffffff;
+    --surface-muted:#f3f0fa;
+    --text:#1a1a1a;
+    --muted:#5c5c5c;
+    --faint:#767676;
+    --border:#ddd8ce;
+    --east:#1f7a6d;
+    --west:#9a6714;
+    --meet:#5b4a8a;
+    --bar-bg:rgba(253,252,249,.96);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#171512;
+      --surface:#221f1b;
+      --surface-muted:#2a2538;
+      --text:#f2ede3;
+      --muted:#c9c2b4;
+      --faint:#a89f8f;
+      --border:#453f36;
+      --east:#4fc4b2;
+      --west:#e0aa4e;
+      --meet:#b7a6e3;
+      --bar-bg:rgba(23,21,18,.96);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Iansui','Noto Serif TC','PMingLiU','MingLiU',serif;
+    padding-top:calc(52px + env(safe-area-inset-top,0px));
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  /* 字體大小選擇器：固定在最上方 */
+  .fontbar{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    background:var(--bar-bg);
+    border-bottom:1px solid var(--border);
+    padding:calc(6px + env(safe-area-inset-top,0px)) 12px 6px;
+  }
+  .fontbar-inner{
+    max-width:var(--content-max);margin:0 auto;
+    display:flex;align-items:center;gap:8px;justify-content:flex-end;
+  }
+  .fontbar .label{font-size:15px;color:var(--muted);margin-right:auto;letter-spacing:.08em}
+  .fontbar button{
+    font-family:inherit;
+    min-width:64px;min-height:38px;
+    padding:6px 14px;
+    font-size:17px;line-height:1.2;
+    color:var(--text);
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:999px;
+    cursor:pointer;
+  }
+  .fontbar button[aria-pressed="true"]{
+    background:var(--meet);border-color:var(--meet);color:#fff;font-weight:700;
+  }
+  @media (prefers-color-scheme: dark){
+    .fontbar button[aria-pressed="true"]{color:#171512}
+  }
+  .fontbar button:focus-visible{outline:2px solid var(--meet);outline-offset:2px}
+
+  .wrap{padding:14px 12px 28px;max-width:var(--content-max);margin:0 auto}
+  h1{font-size:calc(22px * var(--scale));margin:2px 0 4px;line-height:1.4;font-weight:700}
+  .sub{font-size:calc(14px * var(--scale));color:var(--muted);line-height:1.7;margin-bottom:14px}
+  .era{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:16px}
+  .era div{
+    border:1px solid var(--border);border-radius:10px;padding:8px;
+    font-size:calc(13px * var(--scale));line-height:1.6;text-align:center;
+    background:var(--surface);
+  }
+  .era b{display:block;font-size:calc(14px * var(--scale))}
+  .e1{border-top:4px solid var(--east)!important}
+  .e2{border-top:4px solid var(--west)!important}
+  .e3{border-top:4px solid var(--meet)!important}
+  .node{margin-bottom:14px}
+  .q{text-align:center;font-size:calc(17px * var(--scale));font-weight:700;margin:10px 0 8px;line-height:1.5}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:stretch}
+  .card{
+    text-align:left;border-radius:10px;padding:10px 11px;
+    font-size:calc(15px * var(--scale));line-height:1.75;
+    background:var(--surface);border:1px solid var(--border);
+    overflow-wrap:break-word;
+  }
+  .east{border-left:5px solid var(--east)}
+  .west{border-left:5px solid var(--west)}
+  .tag{font-size:calc(12px * var(--scale));font-weight:700;letter-spacing:.1em}
+  .east .tag{color:var(--east)}
+  .west .tag{color:var(--west)}
+  .card b,.meet b,.merge b{font-weight:700}
+  .meet{
+    margin-top:6px;border-radius:10px;padding:10px 12px;
+    font-size:calc(15px * var(--scale));line-height:1.75;
+    background:var(--surface-muted);border:1.5px solid var(--meet);
+    overflow-wrap:break-word;
+  }
+  .meet .tag{color:var(--meet)}
+  .flow{text-align:center;color:var(--faint);font-size:calc(15px * var(--scale));margin:2px 0;line-height:1.4}
+  .merge{
+    border:2px solid var(--meet);border-radius:14px;padding:16px 14px;text-align:center;
+    font-size:calc(16px * var(--scale));line-height:1.9;margin-top:18px;background:var(--surface);
+  }
+  .merge b{font-size:calc(19px * var(--scale))}
+  .merge .merge-body b{font-size:inherit}
+  .foot{font-size:calc(12.5px * var(--scale));color:var(--faint);line-height:1.8;margin-top:14px}
+  .foot p{margin:0}
+  /* 電腦 NB 寬螢幕：內容欄放寬，左右留白減少；手機維持原寬度 */
+  @media (min-width:1024px){
+    :root{--content-max:1180px}
+    .wrap{padding:20px 24px 36px}
+    .fontbar{padding-left:24px;padding-right:24px}
+    .era{gap:12px}
+    .era div{padding:12px}
+    .cols{gap:14px}
+    .card{padding:16px 18px}
+    .meet{margin-top:12px;padding:14px 18px}
+    .node{margin-bottom:20px}
+  }
+  @media (max-width:560px){
+    .cols{grid-template-columns:1fr 1fr}
+    .card{font-size:calc(13.5px * var(--scale));padding:8px}
+    .meet{font-size:calc(13.5px * var(--scale));padding:9px 10px}
+    .era div{font-size:calc(12px * var(--scale));padding:6px 4px}
+    .era b{font-size:calc(13px * var(--scale))}
+    .fontbar .label{display:none}
+    .fontbar-inner{justify-content:center}
+    .fontbar button{flex:1;max-width:140px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<div class="fontbar" role="group" aria-label="字體大小">
+  <div class="fontbar-inner">
+    <span class="label">字體大小</span>
+    <button type="button" data-scale="1.38" aria-pressed="true">標準</button>
+    <button type="button" data-scale="1.62" aria-pressed="false">大字</button>
+    <button type="button" data-scale="1.90" aria-pressed="false">特大字</button>
+  </div>
+</div>
+
+
+<style>
+.qw-nav{box-sizing:border-box;font-family:"Iansui","Noto Serif TC","PMingLiU",serif;background:#0f3d3e;color:#fff;padding:10px 14px}
+.qw-nav-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qw-nav .qw-home{font-weight:700;color:#ffe9b8;text-decoration:none;margin-right:6px}
+.qw-nav a.qw-link{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:4px 14px;font-size:16px;line-height:1.5}
+.qw-nav a.qw-link:hover{background:rgba(255,255,255,.16)}
+.qw-nav a.qw-link[aria-current="page"]{background:#ffe9b8;color:#0f3d3e;border-color:#ffe9b8;font-weight:700}
+.qw-next{box-sizing:border-box;font-family:"Iansui","Noto Serif TC","PMingLiU",serif;max-width:1180px;margin:28px auto;padding:0 14px}
+.qw-next a{display:block;background:#0f3d3e;color:#fff;text-decoration:none;border-radius:14px;padding:18px 22px;font-size:20px;line-height:1.6}
+.qw-next a b{color:#ffe9b8}
+@media(max-width:640px){.qw-nav a.qw-link{font-size:15px;padding:3px 10px}.qw-next a{font-size:18px}}
+</style>
+<nav class="qw-nav" aria-label="群我倫理三頁導覽"><div class="qw-nav-in"><a class="qw-home" href="index.html">群我倫理三頁</a><a class="qw-link" href="ktlee-history.html">一、李國鼎先生生平</a><a class="qw-link" href="adam-smith-meets-confucius.html" aria-current="page">二、孫震校長的東西方線</a><a class="qw-link" href="qun-wo-lun-li.html">三、群我倫理內涵</a></div></nav>
+<main class="wrap">
+  <h1>《等閒識得東風面：當亞當．史密斯遇見孔子》</h1>
+  <div class="sub">孫震先生以朱熹〈春日〉開題：「等閒識得東風面，萬紫千紅總是春。」東風是孔子思想。一個古今的大問題：人如何自利而不傷人。每個問題，東方線與西方線分別陳述回答，左右對齊讀，交會處浮現的是李國鼎先生提出群我倫理的思想與回應。</div>
+
+  <div class="era">
+    <div class="e1"><b>停滯時代</b>春秋・孔子<br>問題：社會如何和諧安定</div>
+    <div class="e2"><b>成長時代</b>十八世紀・史密斯<br>問題：財富如何創造又不傷人</div>
+    <div class="e3"><b>生人社會</b>二十世紀・李國鼎先生<br>問題：熟人倫理如何進入現代</div>
+  </div>
+
+  <section class="node">
+    <div class="q">一、自利如何不傷人？</div>
+    <div class="cols">
+      <div class="card east"><span class="tag">東方線・孔子</span><br>孔子不排斥財富與地位。《論語・里仁》：「富與貴，是人之所欲也；不以其道得之，不處也。」追求財富和地位是人的本能，社會正要利用人追求個人目的的力量，來達成社會的目的。界線在取之的方法：不合乎原則得來的富貴，寧可不要。這個原則就是<b>倫理價值，經濟價值和社會價值都要放在倫理價值之後</b>。</div>
+      <div class="card west"><span class="tag">西方線・史密斯</span><br>史密斯認為人有利己之心，也有利他之心。關心自己的幸福，產生審慎的美德；關心別人的幸福，產生公平與仁慈的美德。<b>公平的定義很清楚，就是不減少別人的利益</b>；仁慈是增加別人的利益。兩者分工分明，自利在審慎裡運行，公平守住不傷人的界線。</div>
+    </div>
+    <div class="flow" aria-hidden="true">╲　╱</div>
+    <div class="meet"><span class="tag">交會・李國鼎先生</span><br>李國鼎先生的主張，正落在兩邊界線的交會處：第六倫<b>不要求人犧牲自己的利益，只要求不侵犯別人的利益</b>。東方說取之以道，西方說不減少別人利益，落在同一條線上——人可以追求自己的利益，但不能傷害別人。</div>
+  </section>
+
+  <section class="node">
+    <div class="q">二、公平與仁慈，界線在哪裡？</div>
+    <div class="cols">
+      <div class="card east"><span class="tag">東方線・孔子</span><br>孔子的君子的境界在誘因之上。《論語・憲問》子路問君子，孔子層層推進：「修己以敬」「修己以安人」「修己以安百姓」。君子超越誘因制度。<b>君子不需要制度給他好處才做好事</b>，做好事本身成就他完美的人格，就是他的目的。國家到了緊要關頭，總有人不計較個人利益，挺身而出撥亂反正。君子是理想人格的典型，境界高，所以不能拿來要求所有人。</div>
+      <div class="card west"><span class="tag">西方線・史密斯</span><br>史密斯對公平與仁慈的要求不同：<b>公平必須要求</b>，因為不遵守公平就傷害到別人，社會上有太多人受傷害，社會就得不到安寧；<b>仁慈只能期待</b>，人家做好事只能期待，不能強迫。資本主義的問題在人一心追求利益，得不到時什麼手段都使得出來；因此，能把公平守住，人與人之間才有安寧。</div>
+    </div>
+    <div class="flow" aria-hidden="true">╲　╱</div>
+    <div class="meet"><span class="tag">交會・李國鼎先生</span><br>李國鼎先生對企業倫理的界定，與史密斯對公平的要求相同：<b>企業倫理止於公平，不及於仁慈</b>；第六倫<b>不要求人人為聖賢，只要求人人守本分</b>。君子修己安人，是給人看的榜樣；公平是每個人都要守的底線，如果沒守住，就會有人受傷害。</div>
+  </section>
+
+  <section class="node">
+    <div class="q">三、倫理靠什麼承載，才不會只剩口號？</div>
+    <div class="cols">
+      <div class="card east"><span class="tag">東方線・孔子</span><br>孔子的禮有雙重意義。林放問禮之本，孔子說：「禮，與其奢也，寧儉；喪，與其易也，寧戚。」禮的本意在真情，不在鋪張。一是倫理準則，包含儀式與規矩，指導人的行為合乎倫理；二是倫理的社會支援體系，也就是社會誘因制度，用仁義引導人的選擇，再用地位與榮譽加強倫理價值。《史記・樂書》：「德厚者位尊，祿重者寵榮，所以總一海內而整齊萬民也。」<b>禮必須隨技術進步、經濟變動、社會變遷、人際關係改變而不斷改變</b>；禮僵化固定，就變成發展的束縛；後人批評禮教吃人，批評的是僵化的禮。孔子對人有較高的期許，所以對禮作為社會支援體系未加強調，只說正名：<b>名正了，各人安於自己的名分，秩序由此而生</b>。孟子不同，他看見一般人的處境，說：『無恒產而有恒心，惟士為能；若民，則無恒產，因無恒心。』士可以沒有產業而守住恒心，一般百姓沒有恒產，就守不住恒心。所以孟子主張<b>先讓百姓有恒產，倫理才落得下來</b>。東方線的承載因此完整。</div>
+      <div class="card west"><span class="tag">西方線・史密斯</span><br>史密斯的承載是市場機制。個人追求自利從事生產，創造的價值成為利息、地租與利潤；利潤率越高，反映創造價值的效率越高。市場把有限資源分配給利潤率最高的廠商，讓社會資源得到的產值最大，<b>個人利益與社會利益因此一致</b>。每個人追求自己利益，好像有一隻<b>看不見的手</b>（invisible hand），帶領達成社會全體利益。史密斯一生著作裡，這個詞只用了三次。法令制度是史密斯的主張，有了<b>法令制度提供人身保障，人才放心走進生人社會</b>。現代成長時代主要就是生人社會，<b>人在社會中熱鬧而孤寂、疏離(being alienated)</b>，因為親人疏遠，親情淡薄了。</div>
+    </div>
+    <div class="flow" aria-hidden="true">╲　╱</div>
+    <div class="meet"><span class="tag">交會・李國鼎先生</span><br>兩邊都說<b>倫理要有制度承載</b>，差別在承載的方式：東方用禮與誘因引導選擇，西方用市場分配資源。李國鼎先生群我倫理的制度面——法規制度、社會資本、<b>社會信任調查</b>——是把禮的現代形式補上，讓<b>一般關係倫理</b>有實施機制，不停留在宣示。</div>
+  </section>
+
+  <section class="node">
+    <div class="q">四、對不認識的人，負什麼責任？</div>
+    <div class="cols">
+      <div class="card east"><span class="tag">東方線・孔子</span><br>儒家倫理分兩種。<b>特殊關係倫理</b>，是與熟人之間的關係：君臣、父子、兄弟、朋友，有恩情、親情、友情與互惠。<b>一般關係倫理</b>，是與不認識的個人和群體之間的關係。倫理的定義是人與人、人與群體、人與自然環境之間，應該維持的適當關係；對生人的那一層，儒家本來就有，只是傳統社會用得少。</div>
+      <div class="card west"><span class="tag">西方線・史密斯</span><br>史密斯所說的公平，適用於互不相識的人：不減少別人的利益，不問對方是誰。市場裡交易的人互不相識，靠公平與契約往來；鄰國富有，在和平通商之下提供更多交易與更大的市場，生人之間可以互利，不必先有交情。</div>
+    </div>
+    <div class="flow" aria-hidden="true">╲　╱</div>
+    <div class="meet"><span class="tag">交會・李國鼎先生</span><br><b>第六倫就是個人與無特定關係者及一般社會大眾之間的倫理</b>。在李國鼎先生的倫理主張裡，現代化是<b>從熟人社會進入生人社會，必須重視對生人權利的尊重</b>，社會才能進入現代社會。孔子給關係分類，史密斯給生人公平的內容，李國鼎先生的第六倫，把兩者接成一倫。</div>
+  </section>
+
+  <section class="node">
+    <div class="q">五、節制從哪裡來？</div>
+    <div class="cols">
+      <div class="card east"><span class="tag">東方線・孔子</span><br>現代西方主流重視個人的權利與利益，<b>孔子思想重視做人的責任與節制</b>。君子的修養由<b>修己以敬、修己以安人，到修己以安百姓</b>，節制先落在自己身上，再向外推廣成安頓別人的力量。</div>
+      <div class="card west"><span class="tag">西方線・史密斯</span><br>史密斯也講節制，叫<b>恰好的審慎</b>（perfect prudence）：做事恰到好處，不過分；嚴格的公平必須嚴守，適當的仁慈也是適當就好。<b>多為別人著想，少為自己著想</b>，節制自己的私欲，把善心加到別人身上，成就人性的完美——constitute the perfection of human nature。孫震先生說，念到這一句，他會流淚。人的利己心強、利他心弱，<b>外部節制因此往往勞而無功</b>。</div>
+    </div>
+    <div class="flow" aria-hidden="true">╲　╱</div>
+    <div class="meet"><span class="tag">交會・李國鼎先生</span><br>外部節制勞而無功，所以李國鼎先生倡導的第六倫，以自律與推愛為動力：<b>推我心，愛別人</b>。<b>盡己之謂忠，推己及人之謂恕</b>。節制來自內心：人把自己的心推到別人身上，第六倫因此有了內在動力。</div>
+  </section>
+
+  <section class="node">
+    <div class="q">六、分配與安定如何兼得？</div>
+    <div class="cols">
+      <div class="card east"><span class="tag">東方線・孔子</span><br>季氏將伐顓臾，冉有、子路來見孔子，孔子說：有國有家者，<b>不患寡而患不均，不患貧而患不安</b>。有國有家的人不擔心貧窮，擔心分配不平均；<b>分配平均就不覺得貧窮，團結就不覺得人少，社會因此安定</b>。遠方的人不服，統治者先修養自己的文化與道德，使他們願意來；他們來了，再使他們安定下來。</div>
+      <div class="card west"><span class="tag">西方線・史密斯</span><br>史密斯講鄰國富有：戰時富有是危險，和平通商時富有提供更多交易與更大市場，經濟上創造容易賺錢享受的環境，人就願意合作維持和平。一個國家從別的國家的富裕得到利益，怎麼可能從別的國家的貧窮得到利益；<b>鄰國富裕起來，自己先得到交易與市場的好處</b>。</div>
+    </div>
+    <div class="flow" aria-hidden="true">╲　╱</div>
+    <div class="meet"><span class="tag">交會・李國鼎先生</span><br>孔子談分配平均帶來安定，史密斯談鄰國富裕帶來交易與和平。台灣經濟發展被舉為典範，指標含成長快速、失業率低、物價穩定、<b>所得與財富分配平均</b>；群我倫理再以<b>社會信任調查</b>，檢驗發展有沒有落到人與人之間。</div>
+  </section>
+
+  <section class="node">
+    <div class="q">七、現代化需要什麼倫理？</div>
+    <div class="cols">
+      <div class="card east"><span class="tag">東方線・孔子</span><br>孔子時代禮壞樂崩，<b>光講倫理無法達成社會和諧安定的希望</b>。古代資源掌握在君主手中，禮有時變成統治者的工具。價值與規範在社會中發生作用，依靠隨時代更新的制度，以及實際運作的組織機制。</div>
+      <div class="card west"><span class="tag">西方線・史密斯</span><br><b>資本主義創造前所未有的財富，也不斷創造災難</b>：企業醜聞、金融危機、外部不經濟把成本丟給自然環境，引起污染、暖化與物種滅絕。《論語・里仁》：「放於利而行，多怨。」人只按利益行事，會引起眾人的怨恨。</div>
+    </div>
+    <div class="flow" aria-hidden="true">╲　╱</div>
+    <div class="meet"><span class="tag">交會・李國鼎先生</span><br>李國鼎先生倡議的第六倫是：經濟成長、社會結構改變、人口都市化、人際關係改變，必須從儒家的特殊主義倫理走出來，切入<b>一般關係倫理</b>。蔣經國先生的財經團隊——孫運璿先生、李國鼎先生、俞國華先生——<b>沒有自己的財富、股票與房子，完全為國家做事</b>，是儒家的君子；第六倫則是給一般人的現代倫理。</div>
+  </section>
+
+  <div class="merge"><b>1981 年，兩條線合流：第六倫</b><br><span class="merge-body">李國鼎先生提出第六倫之後，台灣社會推動群我倫理運動，進行<b>社會信任調查</b>，企業也開始談企業倫理。</span></div>
+
+  <footer class="foot">
+    <p>依據孫震先生著作《等閒識得東風面：當亞當．史密斯遇見孔子》與孫震先生兩篇第六倫稿子整理。</p>
+    <p>李國鼎先生生平見李國鼎時間軸。</p>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('.fontbar button[data-scale]');
+  function setScale(btn){
+    document.documentElement.style.setProperty('--scale', btn.getAttribute('data-scale'));
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+  }
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){ setScale(btn); });
+  });
+})();
+</script>
+<div class="qw-next"><a href="qun-wo-lun-li.html">下一頁：<b>群我倫理內涵</b><br>從排隊、馬路、網路與買東西的生活場景，說明群我倫理怎樣落在每天的日子裡。</a></div>
+</body>
+</html>
