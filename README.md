@@ -16,11 +16,8 @@ AI Ethics and AI Ethics by Design by Cathy Lin
 
 ## 研究誠信 `research-integrity/`
 
-研究誠信 AI 小助理的 BOT 已停止服務，入口連結已移除；頁面保留守則說明與誠信主題內容。
-
 - [研究誠信 AI 小助理](research-integrity/)：臺灣研究誠信守則與誠信原則的說明頁。
 - [研究者的誠信之路](research-integrity/integrity-road.html)：以研究旅程呈現誠實、尊重、嚴謹、課責與透明。
-- [台灣研究誠信 AI 小助理](research-integrity/aibot/) 與[公部門 AI 倫理風險引導員](research-integrity/aibot/gov-AI-risk-bot.html)：原 BOT 說明頁，試用入口已移除。
 - [生成式 AI 介入研究使用之互動式實質評估](research-integrity/RI_EUsubstain.html) 與[高中小論文 AI 使用判斷尺](research-integrity/RI_EUsubstain-high.html)：判斷 AI 使用是否實質、是否揭露的互動評估。
 - [AI Algorithmic Fairness Audit Dashboard](research-integrity/EduData-EbD.html)：教育資料演算法公平稽核儀表板。
 
