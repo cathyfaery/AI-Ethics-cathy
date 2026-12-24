@@ -6,13 +6,13 @@ AI Ethics and AI Ethics by Design by Cathy Lin
 
 網站入口：https://cathyfaery.github.io/AI-Ethics-cathy/
 
-## 群我倫理專門目錄 `qun-wo-lun-li/`
+## 群我倫理專門目錄 `social-ethics/`
 
-入口：https://cathyfaery.github.io/AI-Ethics-cathy/qun-wo-lun-li/
+入口：https://cathyfaery.github.io/AI-Ethics-cathy/social-ethics/
 
-1. [李國鼎先生生平](qun-wo-lun-li/ktlee-history.html)：李國鼎先生 1910 年至 2023 年的時間軸，呈現其生平、財經建設、科技與半導體、第六倫與企業倫理的關鍵時間點。
-2. [孫震校長的東西方線](qun-wo-lun-li/adam-smith-meets-confucius.html)：孫震先生《當亞當・史密斯遇見孔子》講座整理，東方線孔子與西方線亞當・史密斯在七個問題上交會，交會處是李國鼎先生第六倫的回答。
-3. [群我倫理內涵](qun-wo-lun-li/qun-wo-lun-li.html)：從生活場景說明和不認識的人怎樣相處，李國鼎先生第六倫與孫震先生的闡述。
+1. [李國鼎先生生平](social-ethics/ktlee-history.html)：李國鼎先生 1910 年至 2023 年的時間軸，呈現其生平、財經建設、科技與半導體、第六倫與企業倫理的關鍵時間點。
+2. [孫震校長的東西方線](social-ethics/adam-smith-meets-confucius.html)：孫震先生《當亞當・史密斯遇見孔子》講座整理，東方線孔子與西方線亞當・史密斯在七個問題上交會，交會處是李國鼎先生第六倫的回答。
+3. [群我倫理內涵](social-ethics/social-ethics.html)：從生活場景說明和不認識的人怎樣相處，李國鼎先生第六倫與孫震先生的闡述。
 
 ## 研究誠信 `research-integrity/`
 

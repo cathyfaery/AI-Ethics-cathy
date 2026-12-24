@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>懷念李國鼎先生 · 1910–2023 歲月年表</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--ink:#1a222b;--ink2:#3e4c5e;--ink3:#697689;
+--line:#e3e7ed;--line2:#c8d1dc;
+--paper:#fdfcfa;--wash:#f5f3ee;
+--accent:#0e7c86;--warn:#a6510c;--warn-bg:#fdf7ee;
+--serif:"Noto Serif TC","Songti TC",serif;
+--sans:"Noto Sans TC","PingFang TC",system-ui,sans-serif;
+--mono:"IBM Plex Mono",ui-monospace,monospace;
+--spine-x:196px;
+--fs:19px;
+--lh:1.95;
+}
+html.fs-md{--fs:19px;--lh:1.95}
+html.fs-lg{--fs:22px;--lh:2.0}
+html.fs-xl{--fs:25px;--lh:2.05}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;background:var(--paper);color:var(--ink);
+font-family:var(--sans);font-size:var(--fs);line-height:var(--lh);
+-webkit-font-smoothing:antialiased;
+padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+transition:font-size .2s ease;
+}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+::selection{background:#cdeef1}
+
+/* top utility bar (font size + theme) */
+.a11y-bar{
+background:rgba(242,239,233,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+border-bottom:1px solid var(--line2);
+position:sticky;top:0;z-index:70;
+}
+.a11y-in{
+max-width:1020px;margin:0 auto;padding:10px 24px;
+display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.a11y-note{font-size:.82em;color:var(--ink2);font-weight:500;letter-spacing:.03em}
+.fs-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fs-label{font-size:.82em;color:var(--ink2);font-weight:700;margin-right:2px}
+.fs-btn{
+border:1.5px solid var(--line2);background:#fff;color:var(--ink);
+border-radius:8px;padding:6px 14px;min-height:42px;font-weight:700;
+transition:all .18s;display:inline-flex;align-items:center;gap:4px;
+}
+.fs-btn:hover{border-color:var(--accent);color:var(--accent)}
+.fs-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.fs-btn[data-fs="md"]{font-size:16px}
+.fs-btn[data-fs="lg"]{font-size:18.5px}
+.fs-btn[data-fs="xl"]{font-size:21px}
+
+/* hero */
+.hero{
+position:relative;overflow:hidden;
+background:linear-gradient(var(--wash) 1px,transparent 1px),linear-gradient(90deg,var(--wash) 1px,transparent 1px);
+background-size:44px 44px;border-bottom:1px solid var(--line);
+}
+.hero-in{max-width:1020px;margin:0 auto;padding:56px 24px 0;position:relative}
+.trace{position:absolute;right:-30px;top:0;height:100%;opacity:.45;pointer-events:none}
+.kicker{font-family:var(--mono);font-size:.82em;letter-spacing:.28em;color:var(--accent);margin:0 0 12px;font-weight:600}
+h1{font-family:var(--serif);font-weight:900;margin:0;font-size:clamp(64px,14vw,144px);line-height:1.06;letter-spacing:.06em}
+h1 span{color:var(--accent)}
+.hero-sub{font-family:var(--serif);font-size:clamp(22px,3.6vw,31px);font-weight:700;color:var(--ink);margin:22px 0 0;line-height:1.65;max-width:34em}
+.hero-intro{color:var(--ink2);font-size:1.02em;line-height:var(--lh);max-width:44em;margin:20px 0 0}
+.hero-meta{font-size:.84em;color:var(--ink3);margin:20px 0 0;letter-spacing:.04em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:44px 0 0;border-top:1px solid var(--line2)}
+.stat{padding:22px 18px 28px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.num{font-family:var(--mono);font-weight:600;font-size:clamp(36px,5.5vw,54px);line-height:1;color:var(--ink)}
+.num small{font-size:.46em;color:var(--accent);font-weight:600;margin-left:3px}
+.lab{font-size:.86em;color:var(--ink2);margin-top:10px;line-height:1.65}
+
+/* overview */
+.overview{max-width:1020px;margin:0 auto;padding:48px 24px 8px}
+.overview h2,.sec-h{font-family:var(--serif);font-size:clamp(28px,4.2vw,38px);font-weight:700;margin:0 0 10px}
+.lede{color:var(--ink2);margin:0 0 26px;max-width:46em;line-height:var(--lh)}
+.track-lab{font-size:.85em;font-weight:700;letter-spacing:.08em;color:var(--ink2);margin:22px 0 8px}
+.track{display:flex;min-height:4.2em;height:auto;border:1.5px solid var(--line2);border-radius:12px;overflow:hidden;background:#fff}
+.seg{
+position:relative;border:none;border-right:1px solid var(--line2);background:#fff;
+padding:10px 12px;text-align:left;min-width:0;overflow:hidden;transition:background .25s;
+}
+.seg:last-child{border-right:none}
+.seg::before{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:var(--c)}
+.seg:hover,.seg:focus-visible{background:var(--wash)}
+.s-name{display:block;font-weight:700;font-size:.88em;line-height:1.35;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.s-yrs{display:block;font-family:var(--mono);font-size:.76em;color:var(--ink3);margin-top:3px;white-space:nowrap}
+.track.parallel{min-height:3.6em;height:auto;border-style:dashed}
+.seg.ghost{border-right:none;pointer-events:none;background:repeating-linear-gradient(45deg,#fff,#fff 6px,var(--wash) 6px,var(--wash) 12px)}
+.seg.ghost::before{display:none}
+.scale{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.8em;color:var(--ink3);margin-top:8px}
+
+/* sticky nav */
+.nav{
+position:sticky;top:var(--a11y-h,62px);z-index:50;background:rgba(253,252,250,.96);
+backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+border-bottom:1.5px solid var(--line2);margin-top:36px;
+}
+.nav-in{max-width:1020px;margin:0 auto;padding:12px 24px;display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.pill{
+border:1.5px solid var(--line2);background:#fff;color:var(--ink);
+border-radius:999px;padding:.45em .95em;font-size:.88em;font-weight:600;min-height:44px;
+transition:all .2s;white-space:nowrap;
+}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+.pill.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.spacer{flex:1}
+.pill.filter.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.pill.filter.warnf.on{background:var(--warn);border-color:var(--warn);color:#fff}
+
+/* timeline */
+main{max-width:1020px;margin:0 auto;padding:0 24px}
+.tl-wrap{position:relative}
+.spine{position:absolute;top:0;bottom:0;left:var(--spine-x);width:3px;background:var(--line);border-radius:3px}
+.spine-fill{
+position:absolute;top:0;left:0;width:100%;height:0;border-radius:3px;
+background:linear-gradient(180deg,#5b6b7c,#0e7c86 30%,#1d5fa8 52%,#6d4fc2 72%,#b7791f 88%,#a33d4e);
+}
+.era{padding:64px 0 8px;scroll-margin-top:calc(var(--a11y-h,62px) + 76px)}
+.era-head{padding-left:calc(var(--spine-x) + 44px);position:relative;margin-bottom:32px}
+.e-no{font-size:.84em;letter-spacing:.18em;color:var(--c);font-weight:700}
+.era-head h2{font-family:var(--serif);font-weight:900;margin:6px 0 6px;font-size:clamp(34px,5.8vw,52px);line-height:1.2;letter-spacing:.03em}
+.e-yrs{font-family:var(--mono);font-size:.92em;color:var(--ink3);font-weight:500}
+.e-lede{color:var(--ink2);max-width:42em;margin:16px 0 0;font-size:1.02em;line-height:var(--lh)}
+.e-dot{
+position:absolute;left:calc(var(--spine-x) - 10px);top:14px;width:22px;height:22px;border-radius:50%;
+background:#fff;border:4px solid var(--c);box-shadow:0 0 0 5px var(--paper);
+}
+
+.ev{position:relative;display:grid;grid-template-columns:var(--spine-x) 1fr;margin:0 0 20px}
+.when{text-align:right;padding:20px 34px 0 0;font-family:var(--mono);font-weight:600;font-size:clamp(22px,3.2vw,30px);line-height:1.25;color:var(--ink)}
+.when small{display:block;font-family:var(--sans);font-size:.64em;font-weight:600;color:var(--ink2);margin-top:4px;letter-spacing:.04em}
+.node{
+position:absolute;left:calc(var(--spine-x) - 7px);top:28px;width:16px;height:16px;border-radius:50%;
+background:#fff;border:3px solid var(--line2);transition:all .35s;z-index:2;
+}
+.ev.lit .node{border-color:var(--c);background:var(--c);box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 16%,transparent)}
+.ev.major .node{width:20px;height:20px;left:calc(var(--spine-x) - 9px);top:26px}
+.card{margin-left:44px;border:1.5px solid var(--line2);border-radius:16px;background:#fff;transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:var(--accent);box-shadow:0 10px 30px -18px rgba(16,28,38,.25)}
+.ev.major .card{border-color:var(--line2);background:linear-gradient(180deg,#fff,var(--wash))}
+.card-btn{width:100%;display:flex;align-items:flex-start;gap:16px;text-align:left;background:none;border:none;padding:22px 24px;min-height:52px;color:inherit}
+.card-btn .t{flex:1;min-width:0}
+.title{font-family:var(--serif);font-weight:700;line-height:1.5;font-size:1.22em;color:var(--ink)}
+.ev.major .title{font-size:1.34em}
+.brief{display:block;color:var(--ink2);font-size:1em;margin-top:10px;line-height:var(--lh)}
+.chev-wrap{
+flex:none;display:inline-flex;align-items:center;gap:6px;margin-top:2px;
+border:1.5px solid var(--line2);border-radius:999px;padding:.35em .75em;
+color:var(--ink2);font-size:.8em;font-weight:700;background:#fff;transition:all .25s;
+}
+.chev-icon{display:inline-block;transition:transform .3s;font-size:1em}
+.card.open .chev-wrap{background:var(--c);border-color:var(--c);color:#fff}
+.card.open .chev-icon{transform:rotate(180deg)}
+
+.detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .38s cubic-bezier(.4,0,.2,1)}
+.card.open .detail{grid-template-rows:1fr}
+.detail-in{overflow:hidden;min-height:0}
+.detail-body{padding:20px 24px 24px;border-top:1px dashed var(--line2)}
+.detail-body p{margin:0 0 16px;color:var(--ink);font-size:1em;line-height:var(--lh)}
+.why{
+margin:18px 0 4px;padding:18px 20px;border-radius:12px;
+background:color-mix(in srgb,var(--c) 8%,#fff);border:1.5px solid color-mix(in srgb,var(--c) 25%,#fff);
+}
+.why-lab{font-size:.88em;letter-spacing:.14em;font-weight:700;color:var(--c);margin:0 0 6px}
+.why p:last-child{margin:0;font-size:.98em;line-height:var(--lh);color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{font-size:.8em;letter-spacing:.03em;border:1px solid var(--line2);color:var(--ink2);border-radius:999px;padding:.25em .75em;background:#fff}
+.tag.src{color:var(--c);border-color:color-mix(in srgb,var(--c) 45%,#fff);font-weight:700}
+.tag.warn{color:var(--warn);border-color:#e6c594;background:var(--warn-bg);font-weight:700}
+.flag{
+display:inline-block;font-size:.74em;font-weight:700;letter-spacing:.08em;
+color:#fff;background:var(--c);border-radius:6px;padding:.15em .55em;vertical-align:2px;margin-right:10px;
+}
+.flag.warnf{background:var(--warn)}
+.ev.hidden,.era.hidden{display:none}
+
+/* reveal */
+.rv{transform:translateY(14px);transition:transform .55s ease}
+.rv.in{transform:none}
+
+/* quote */
+.quote{
+margin:72px 0 12px;padding:56px 28px;text-align:center;
+border-top:1.5px solid var(--line2);border-bottom:1.5px solid var(--line2);
+background:radial-gradient(560px 220px at 50% 0%,#eef7f8,transparent 70%);
+}
+.quote blockquote{font-family:var(--serif);font-weight:900;margin:0;font-size:clamp(30px,5.6vw,50px);line-height:1.5;letter-spacing:.04em}
+.quote figcaption{color:var(--ink2);margin:22px auto 0;font-size:.98em;line-height:var(--lh);max-width:40em}
+.quote .mono{font-family:var(--mono);font-size:.84em;color:var(--ink3);display:inline-block;margin-top:8px}
+
+/* sources */
+.sources{margin-top:56px;border-top:1.5px solid var(--line2);padding:40px 0 68px}
+.sources h2{font-family:var(--serif);font-size:clamp(26px,3.8vw,32px);margin:0 0 10px}
+.sources ol{margin:0;padding-left:1.5em;color:var(--ink2);line-height:var(--lh)}
+.sources li{margin-bottom:14px}
+.sources a{color:var(--accent);text-decoration:underline;text-underline-offset:4px;word-break:break-all}
+.colophon{font-size:.82em;color:var(--ink3);letter-spacing:.04em;margin-top:28px;line-height:1.9}
+.empty{display:none;text-align:center;color:var(--ink2);padding:60px 20px;font-size:1.05em}
+.empty.show{display:block}
+
+@media (max-width:720px){
+:root{--spine-x:16px}
+.a11y-in{padding:10px 16px}
+.hero-in{padding-top:40px}
+.trace,.spacer,.seg.ghost{display:none}
+.stats{grid-template-columns:repeat(2,1fr)}
+.stat{padding:16px 14px 20px}
+.stat:nth-child(3){border-left:none;padding-left:0}
+.stat:nth-child(n+3){border-top:1px solid var(--line)}
+.track,.track.parallel{height:auto;flex-direction:column}
+.seg{border-right:none;border-bottom:1px solid var(--line2);padding:14px 16px;min-height:56px}
+.seg::before{inset:0 auto 0 0;width:6px;height:auto}
+.s-name{white-space:normal;font-size:.92em}
+.nav-in{padding:10px 16px}
+.pill{padding:.4em .8em;font-size:.85em;min-height:42px}
+main,.overview{padding-left:16px;padding-right:16px}
+.era{padding-top:48px}
+.era-head{padding-left:38px}
+.ev{grid-template-columns:1fr}
+.when{text-align:left;padding:0 0 6px 38px;font-size:24px}
+.when small{display:inline;margin-left:8px}
+.card{margin-left:38px}
+.card-btn{padding:18px 16px;flex-wrap:wrap}
+.chev-wrap{margin-top:8px}
+.detail-body{padding-left:16px;padding-right:16px}
+.quote{padding:44px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.rv,.detail,.chev-icon,.node{transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="a11y-bar" role="region" aria-label="閱讀字體大小調整">
+  <div class="a11y-in">
+    <span class="a11y-note">李國鼎先生生平與時代年表</span>
+    <div class="fs-group" role="group" aria-label="字體大小切換">
+      <span class="fs-label">字體大小：</span>
+      <button type="button" class="fs-btn on" data-fs="md" aria-pressed="true">標準</button>
+      <button type="button" class="fs-btn" data-fs="lg" aria-pressed="false">大字</button>
+      <button type="button" class="fs-btn" data-fs="xl" aria-pressed="false">特大字</button>
+    </div>
+  </div>
+</div>
+
+
+<style>
+.qw-nav{box-sizing:border-box;font-family:"Iansui","Noto Serif TC","PMingLiU",serif;background:#0f3d3e;color:#fff;padding:10px 14px}
+.qw-nav-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qw-nav .qw-home{font-weight:700;color:#ffe9b8;text-decoration:none;margin-right:6px}
+.qw-nav a.qw-link{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:4px 14px;font-size:16px;line-height:1.5}
+.qw-nav a.qw-link:hover{background:rgba(255,255,255,.16)}
+.qw-nav a.qw-link[aria-current="page"]{background:#ffe9b8;color:#0f3d3e;border-color:#ffe9b8;font-weight:700}
+.qw-next{box-sizing:border-box;font-family:"Iansui","Noto Serif TC","PMingLiU",serif;max-width:1180px;margin:28px auto;padding:0 14px}
+.qw-next a{display:block;background:#0f3d3e;color:#fff;text-decoration:none;border-radius:14px;padding:18px 22px;font-size:20px;line-height:1.6}
+.qw-next a b{color:#ffe9b8}
+@media(max-width:640px){.qw-nav a.qw-link{font-size:15px;padding:3px 10px}.qw-next a{font-size:18px}}
+</style>
+<nav class="qw-nav" aria-label="群我倫理三頁導覽"><div class="qw-nav-in"><a class="qw-home" href="index.html">群我倫理三頁</a><a class="qw-link" href="ktlee-history.html" aria-current="page">一、李國鼎先生生平</a><a class="qw-link" href="adam-smith-meets-confucius.html">二、孫震校長的東西方線</a><a class="qw-link" href="qun-wo-lun-li.html">三、群我倫理內涵</a></div></nav>
+<header class="hero">
+<div class="hero-in">
+<svg class="trace" width="340" height="560" viewBox="0 0 340 560" fill="none" aria-hidden="true">
+<path d="M60 560 V300 H150 V140 H260 V0" stroke="#0e7c86" stroke-width="1.5"/>
+<path d="M120 560 V380 H220 V220 H320" stroke="#ccd6e2" stroke-width="1.5"/>
+<path d="M20 560 V440 H90 V260" stroke="#ccd6e2" stroke-width="1.5"/>
+<circle cx="150" cy="300" r="5" fill="#fff" stroke="#0e7c86" stroke-width="2"/>
+<circle cx="260" cy="140" r="5" fill="#fff" stroke="#6d4fc2" stroke-width="2"/>
+<circle cx="220" cy="380" r="5" fill="#fff" stroke="#ccd6e2" stroke-width="2"/>
+<circle cx="90" cy="440" r="5" fill="#fff" stroke="#ccd6e2" stroke-width="2"/>
+</svg>
+<p class="kicker">K. T. LI · 1910 — 2001</p>
+<h1>李國鼎<span>。</span></h1>
+<p class="hero-sub">李國鼎先生一生奉獻給台灣的經濟、科技與高等教育，世人敬稱他為「台灣經濟建設的建築師」與「科技教父」。</p>
+<p class="hero-intro">我們根據七份珍貴文獻逐一核對，將李先生九十一年的人生歲月，整理為六個時期、三十四個重要時刻。循著年份往下讀，得以看見一位物理學者如何走入財經建設，為台灣打下經濟起飛的根基，進而開創半導體與高科技產業；晚年更提出「第六倫」，關懷人與社會大眾之間的互信。經濟成長、科技進步與倫理建設，在李先生一生中前後相承，寫下了台灣現代化最動人的篇章。</p>
+<p class="hero-meta">依孫震先生兩篇懷念文稿整理 · 時間跨度 1910–2023</p>
+<div class="stats">
+<div class="stat"><div class="num"><span data-count="91">0</span><small>歲餘</small></div><div class="lab">1910–2001 的人生歲月<br>享壽九十二（依虛歲計）</div></div>
+<div class="stat"><div class="num"><span data-count="13">0</span><small>次</small></div><div class="lab">抗戰期間搬家遷居次數<br>一年之中最多曾搬四次</div></div>
+<div class="stat"><div class="num"><span data-count="60">0</span><small>載</small></div><div class="lab">與夫人宋競雄女士結褵<br>1937 年在武昌戰火中成婚</div></div>
+<div class="stat"><div class="num"><span data-count="12">0</span><small>所</small></div><div class="lab">國內外大學頒贈榮譽博士<br>退休後仍備受國際推崇</div></div>
+</div>
+</div>
+</header>
+
+<section class="overview">
+<h2>先看全貌，再細讀歲月</h2>
+<p class="lede">下面兩條時間橫帶，是依照真實年份比例排列的。上面這條是「主線」：求學與抗戰歷時最久，財經建設與部長任內奠定了經濟制度的基礎，科技與半導體十二年則開創了產業新局。下面虛線是「平行線（第六倫）」：李先生推動高科技產業的同時，也深切思索現代社會裡人與群體的相處之道。點選任何一個階段，即可前往該段歲月細讀。</p>
+<p class="track-lab">主線 · 公職生涯與科技建設</p>
+<div class="track" id="trackMain"></div>
+<p class="track-lab">平行線 · 第六倫與企業倫理（與公職歲月並行推進）</p>
+<div class="track parallel" id="trackPar"></div>
+<div class="scale"><span>1910</span><span>1940</span><span>1970</span><span>2000</span><span>2023</span></div>
+</section>
+
+<nav class="nav" aria-label="階段導覽與篩選">
+<div class="nav-in" id="navIn"></div>
+</nav>
+
+<main>
+<div class="tl-wrap" id="tlWrap">
+<div class="spine" aria-hidden="true"><div class="spine-fill" id="spineFill"></div></div>
+<div id="eras"></div>
+</div>
+<p class="empty" id="emptyMsg">目前這個分類沒有事件，請點選其他按鈕查看。</p>
+
+<figure class="quote rv">
+<blockquote>「沒有李國鼎，<br>就沒有台積電。」</blockquote>
+<figcaption>這句話出自張忠謀先生，蔡英文總統於 2023 年第一屆「李國鼎獎」頒獎典禮上特別引述。1987 年台積電創立之際，李國鼎先生全力協助；在公司成立之前，科學園區與政策先行籌備，資金與信心逐步凝聚，李先生四處奔走協調，功在奠基。後人的感念之情，全凝聚在這句話之中。<br><span class="mono">2023 年 11 月 9 日 · 總統府頒獎典禮致詞</span></figcaption>
+</figure>
+
+<section class="sources">
+<h2>文獻與資料出處</h2>
+<p class="lede">每張事件卡片下方都標明了資料來源，便於讀者回溯查證。我們將簡短的年表條目鋪陳為親切好讀的敘述，並說明背後的時代意義；史料未記載的細節，則一概不予臆測。</p>
+<ol>
+<li>孫震先生〈李國鼎與第六倫〉（以 2021／2022 年演講整理稿為底本，並參照 2013 年紀念文稿融合整理）。</li>
+<li>財政部財政史料陳列室〈李國鼎故居〉：記錄家庭生活、抗戰遷居與泰安街故居日常。<br><a href="https://museum.mof.gov.tw/singlehtml/7fbdbc6247a041f897d74d22a4331426?cntId=866ec71a72b14556bf0a0c54cf255b6d" target="_blank" rel="noopener">museum.mof.gov.tw</a></li>
+<li>KT基金會（李國鼎科技發展基金會）〈李國鼎先生大事件〉年表（1910–2001）。<br><a href="https://www.ktli.org.tw/menu15.php" target="_blank" rel="noopener">ktli.org.tw/menu15.php</a></li>
+<li>中央研究院李國鼎資料庫〈李國鼎先生生平事蹟〉。<br><a href="https://ktli.sinica.edu.tw/biography.php" target="_blank" rel="noopener">ktli.sinica.edu.tw/biography.php</a></li>
+<li>總統府第一屆李國鼎獎頒獎典禮致詞（2023 年 11 月 9 日）：回顧半導體產業發展歷程。<br><a href="https://www.president.gov.tw/News/28048" target="_blank" rel="noopener">president.gov.tw/News/28048</a></li>
+<li>文化部國家文化記憶庫〈國家科學技術會議〉歷史影像紀錄（台灣電影文化公司拍攝，國家電影及視聽文化中心建檔）：核實第一次全國科技會議召開於 1978 年 1 月 30 日。<br><a href="https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&amp;id=702771" target="_blank" rel="noopener">tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&amp;id=702771</a></li>
+<li>國家發展委員會檔案管理局《行政院歷史資料》（第 05-1 篇，頁庫存檔）：核實李國鼎先生於 1953 年 8 月進入行政院經濟安定委員會體系任職。<br><a href="https://web.archive.org/web/20161227130435/http://atc.archives.gov.tw/govreform/ebook/download/05-1.pdf" target="_blank" rel="noopener">web.archive.org/.../atc.archives.gov.tw/govreform/ebook/download/05-1.pdf</a></li>
+</ol>
+<p class="colophon">來源標示說明：孫震先生文稿　KT基金會年表　中研院資料庫　財政史料　總統府 2023 致詞　國家文化記憶庫　行政院歷史資料</p>
+</section>
+</main>
+
+<script>
+const ERAS = [
+ {
+  "id": "era1",
+  "no": "第一階段",
+  "name": "求學與抗戰",
+  "yrs": "1910 – 1948",
+  "from": 1910,
+  "to": 1948,
+  "color": "#5b6b7c",
+  "lede": "這是李先生作為物理學者的養成期，也是在戰火中奔波報國的歲月。早年他在國內研習物理、畢業後春風化雨，隨後遠赴英國劍橋大學，在舉世聞名的凱文迪斯實驗室深造。抗戰爆發後，他毅然放棄學業返國共赴國難，協助維修防空設備、培訓機械人才，八年間隨著戰局遷居了十三次。劍橋的訓練培養了他科學求真的眼光，抗戰的磨難則鍛鍊出他堅韌務實的品格，兩者相融，成為日後建設台灣最深厚的底蘊。",
+  "events": [
+   {
+    "y": "1910",
+    "sub": "1 月 28 日",
+    "major": true,
+    "title": "1910 年誕生：九十一年不凡人生的起點",
+    "brief": "1910 年 1 月 28 日，李國鼎先生出生。他的一生親歷戰亂、台灣經濟起飛，直至半導體時代來臨。",
+    "detail": [
+     "1910 年 1 月 28 日，李國鼎先生出生。他一生先是物理學者，繼而成為財經首長，晚年更倡導第六倫；三種身分前後相承，貫串其中的精神，就是用科學的方法解決社會問題，以長遠的眼光擘劃國家建設。",
+     "各份文獻多記載李先生享壽九十二歲。若從 1910 年 1 月 28 日至 2001 年 5 月 31 日實際計算，足歲為九十一歲餘，九十二歲則是依傳統虛歲計算。本文將兩種算法一併說明，以供讀者對照。"
+    ],
+    "why": "李先生的人生橫跨九十一年，親眼見證數個時代的轉折。日後他主持國家政策之所以眼光長遠、格局宏大，正源自這樣深厚的人生歷練。",
+    "src": ["KT基金會年表", "財政史料"]
+   },
+   {
+    "y": "1926",
+    "sub": "考入大學",
+    "title": "十六歲考入大學：先入數學系，二年級轉入物理系",
+    "brief": "1926 年，李先生十六歲考入大學，依KT基金會〈大事件〉年表記載，先入數學系就讀，二年級轉入物理系，奠定深厚的數理學術根基。",
+    "detail": [
+     "1926 年，李國鼎先生十六歲考入大學。依據KT基金會〈大事件〉年表記載，李先生先考入數學系，二年級再轉入物理系（另孫震先生〈李國鼎與第六倫〉文稿則概括記載為主修物理、輔修數學，均指向他同時具備數學與物理的雙重訓練）。",
+     "物理訓練人探究事物的本質，數學訓練人精密分析問題。日後他推動財稅自動化、擘劃科技政策，凡事講求證據與邏輯規劃，思維方式正是源於早年紮實的數理訓練。"
+    ],
+    "why": "數學與物理的雙重訓練，培養了他精密分析與探究本質的能力，成為日後主持財經與科技政策決策風格的源頭。",
+    "src": ["KT基金會年表", "孫震先生文稿"]
+   },
+   {
+    "y": "1930",
+    "sub": "大學畢業",
+    "title": "畢業後投身教職：深信教育是培育人才的根本",
+    "brief": "1930 年大學畢業後，李先生先後在鍾南中學與金陵女子大學任教。這段執教經歷，養成他一生重視人才培育的信念。",
+    "detail": [
+     "1930 年大學畢業後，李國鼎先生走進教室，先後任教於鍾南中學與金陵女子大學（其中任教鍾南中學一節，見於中央研究院李國鼎資料庫的珍貴紀錄）。",
+     "親身站在講台上，讓李先生深刻體會知識傳授貴在日積月累，人才養成必須從教育紮根。日後他推動職業教育、學童營養午餐，乃至晚年的企業倫理教育紮根計畫，都源於同一個信念：國家的競爭力繫於人才，而人才的培育始於教育。"
+    ],
+    "why": "這段任教歲月是理解李先生日後施政的重要鑰匙——無論發展經濟或科技，他始終把「培育人才」放在設備與資金之前。",
+    "src": ["中研院資料庫"]
+   },
+   {
+    "y": "1934",
+    "sub": "負笈劍橋",
+    "major": true,
+    "title": "進入劍橋大學凱文迪斯實驗室：親炙世界物理重鎮",
+    "brief": "1934 年，李先生考取公費赴英國劍橋大學，在凱文迪斯實驗室受羅賽福博士指導研究物理，奠定日後推動科技政策的學術眼光。",
+    "detail": [
+     "1934 年，李國鼎先生遠赴英國劍橋大學，進入著名的凱文迪斯實驗室（Cavendish Laboratory），在諾貝爾獎得主羅賽福（Rutherford）博士指導下從事物理研究。這座實驗室是近代物理學的搖籃，李先生親身參與世界一流的科研工作，深刻體會如何提出問題、驗證證據與團隊分工。",
+     "這段經歷讓李先生見識到世界頂尖學術的運作水準。日後他倡議設立新竹科學園區、主張台灣發展高科技產業，這份信心正來自他親身的見識：技術差距固然存在，但只要人才、制度與決心三者兼備，台灣一定能迎頭趕上。"
+    ],
+    "why": "劍橋歲月給了李先生一把衡量世界水準的尺，這把尺所量出的，正是日後新竹科學園區與半導體產業的宏偉藍圖。",
+    "src": ["KT基金會年表"]
+   },
+   {
+    "y": "1937",
+    "sub": "返國 · 成婚",
+    "major": true,
+    "title": "毅然返國共赴國難，武昌戰火中成婚",
+    "brief": "1937 年抗戰爆發，李先生放棄劍橋學業返國，在貴陽花溪維修防空設備、培訓機械人才；同年 12 月 15 日在武昌與宋競雄女士結為連理。",
+    "detail": [
+     "1937 年對日抗戰全面爆發，李國鼎先生毅然放棄劍橋大學的學業，返回祖國共赴國難。他前往貴陽花溪支援防空設備的維修工作，並積極培訓機械技術人才，將物理學者的專業直接投入國防與建設。",
+     "同年 12 月 15 日，李先生在武昌與宋競雄女士結婚（兩人相識於南京金陵女子文理學院）。婚禮舉行時，距離南京陷落僅僅兩天，家國之痛與新婚之喜交織在一起。隨後的八年抗戰裡，夫婦倆隨著戰局遷居了十三次，最多一年搬過四次家，顛沛流離之苦可見一斑。",
+     "這段戰火洗禮讓李先生深知社會安定的可貴與建設的艱難。日後他在台灣擘劃制度與產業，格外珍惜安定、腳踏實地，正是抗戰歲月留下的深刻印記。"
+    ],
+    "why": "李先生的愛國情懷見於返國、修設備、育人才與戰火中成家的具體行動，成為他日後建設台灣的深層底蘊。",
+    "src": ["中研院資料庫", "財政史料"]
+   },
+   {
+    "y": "1948",
+    "sub": "7 月 1 日",
+    "major": true,
+    "title": "受邀渡海來台，從此定居奉獻一生",
+    "brief": "1948 年 7 月 1 日，李先生受周茂柏先生之邀來到台灣，從此終身定居。同年 12 月夫人宋競雄女士抵台，夫婦住進公司宿舍，後院搭小雞舍貼補家用。",
+    "detail": [
+     "1948 年 7 月 1 日，李國鼎先生受周茂柏先生之邀來到台灣。此後五十餘年，李先生的人生與這座島嶼緊密相連，從財經改革到科技起飛，將畢生心力無私奉獻給台灣。",
+     "同年 12 月，宋競雄女士也來到台灣，夫婦倆住進台北市臨沂街 44 巷 3 號的公司宿舍。當時生活相當清苦，宋女士在後院搭了一座小雞舍，養雞貼補家用。日後執掌台灣財經與科技大政的李先生，起點正是一間樸素的公司宿舍與後院的小雞舍；他一生清廉節儉的風範，正是從這樣的生活中磨鍊出來的。"
+    ],
+    "why": "1948 年的渡海來台，開啟了李先生後半生的偉大事業，也為台灣帶來一位深刻改變經濟與科技命運的建築師。",
+    "src": ["KT基金會年表", "財政史料"]
+   }
+  ]
+ },
+ {
+  "id": "era2",
+  "no": "第二階段",
+  "name": "來台與財經建設",
+  "yrs": "1948 – 1965",
+  "from": 1948,
+  "to": 1965,
+  "color": "#0e7c86",
+  "lede": "來台後的十七年間，李先生從美援會秘書長做起，一步一腳印建立起台灣經濟起飛的制度基礎。當時台灣資金短缺、外匯吃緊，產業經驗也還在摸索。李先生參與推動「十九點財經改革措施」與「獎勵投資條例」，方向十分明確：吸引外資、鼓勵民間投資、創造就業機會。十七年之間，台灣從依賴美援走向自立自強，現代經濟的制度骨架就此穩固。",
+  "events": [
+   {
+    "y": "1953",
+    "sub": "8 月",
+    "title": "進入經濟安定委員會體系：邁向財經決策核心",
+    "brief": "1953 年 8 月，李先生受徵召進入行政院經濟安定委員會（工業委員會）擔任專任委員，正式踏入國家財經決策體系（經行政院歷史檔案資料核實確認為 8 月）。",
+    "detail": [
+     "1953 年 8 月，李國鼎先生放棄臺灣造船公司總經理職務，受徵召進入行政院經濟安定委員會（工業委員會）擔任專任委員，負責一般工業規劃（另中央研究院資料庫記載 9 月經安會正式掛牌成立，經比對KT基金會年表與國家發展委員會檔案管理局《行政院歷史資料》第五章第一節紀錄，已確證李先生於 1953 年 8 月進入經安會體系任職）。",
+     "經安會統籌當時的經濟事務，舉凡物價穩定、外匯分配、工業發展與美援運用都在其職掌之中。李先生在這裡學會如何在資源極度有限的情況下，排出施政的輕重緩急，為日後主持大型財經改革累積了寶貴經驗。"
+    ],
+    "why": "這是李先生從工業專家走向國家決策者的關鍵起點；此後四十年間，台灣財經與科技政策的重大轉折，幾乎都有他的身影。",
+    "src": ["KT基金會年表", "行政院歷史資料"]
+   },
+   {
+    "y": "1955",
+    "sub": "提升效率",
+    "title": "推動成立中國生產力中心：把現代管理方法帶進工廠",
+    "brief": "1955 年，李先生推動成立中國生產力中心，將現代化生產力觀念與管理方法引入台灣產業界，協助企業提升經營效率。",
+    "detail": [
+     "1955 年，李國鼎先生推動成立中國生產力中心。所謂「生產力」，就是用同樣的人力與設備，生產出更多、品質更好的產品；從生產流程安排、品質管制到成本核算，都屬於現代化管理的範疇。",
+     "當時台灣產業多半停留在農業與初級加工階段，經營方式急需現代化。生產力中心手把手傳授管理方法，幫助工廠改善體質；企業效率提高了，產品才能打開外銷市場，員工收入隨之增加，千千萬萬個家庭的生活也跟著改善。"
+    ],
+    "why": "生產力中心充分展現了李先生用科學方法改善實務的精神，也是台灣中小企業邁向現代化的重要推手。",
+    "src": ["KT基金會年表"]
+   },
+   {
+    "y": "1958",
+    "sub": "9 月",
+    "major": true,
+    "title": "出任美援會秘書長：居於財經決策的樞紐",
+    "brief": "1958 年 9 月美援會改組，陳誠先生任主任委員，尹仲容先生任副主任委員，李國鼎先生出任秘書長，肩負統籌美援與經濟計畫的重任。",
+    "detail": [
+     "1958 年，李先生隨團訪問越南；同年 9 月美援會改組，由陳誠先生擔任主任委員、尹仲容先生擔任副主任委員，李國鼎先生出任秘書長，並兼任兩項召集人。當時美援資源的運用攸關台灣建設成敗，秘書長綜理會務，正處於財經決策的核心樞紐。",
+     "李先生在這個位置上深切體認到：美援終究有停止的一天，台灣必須趁早建立能自己站起來的經濟體質。這份強烈的危機意識，貫穿了他日後所有的改革主張。"
+    ],
+    "why": "美援會秘書長的歷練，讓李先生同時具備國際視野與本土實務經驗，這份全局眼光成為日後財經改革與科技政策的基石。",
+    "src": ["KT基金會年表", "中研院資料庫"]
+   },
+   {
+    "y": "1960",
+    "sub": "關鍵改革",
+    "major": true,
+    "title": "十九點財經改革措施與獎勵投資條例：帶領經濟走向自由開放",
+    "brief": "1960 年，十九點財經改革措施與獎勵投資條例相繼實施，台灣經濟從政府管制轉向自由開放，為加工出口與外資來台奠定基礎。",
+    "detail": [
+     "1960 年是台灣經濟發展史上的關鍵分水嶺：「十九點財經改革措施」與「獎勵投資條例」相繼推出。改革的核心精神在於鬆綁管制、鼓勵投資，讓民間企業敢於生產、外國資金樂於進駐，台灣產品得以大步走向國際市場。",
+     "孫震先生在文稿中詳述，十九點財經改革涵蓋節約消費、鼓勵儲蓄與投資、改善投資環境、扶植民營企業、促進出口、改革稅制、建立單一匯率、放寬貿易管制以及健全銀行體系等，是一套將台灣經濟從管制轉向自由市場的完整制度工程；而獎勵投資條例則透過租稅減免，大力帶動了早期的投資與出口熱潮。",
+     "改革的成果很快就反映在工廠林立、訂單湧入與就業機會大增上。後來台灣加工出口區蓬勃發展、外資相繼來台，源頭都可追溯至 1960 年的制度突破。"
+    ],
+    "why": "1960 年的改革為台灣經濟奇蹟打開了大門。李先生深信「良好的制度設計，遠勝過一時的補貼」，這是他一生信守的施政原則。",
+    "src": ["孫震先生文稿", "KT基金會年表"]
+   },
+   {
+    "y": "1963",
+    "sub": "9 月 1 日",
+    "title": "美援會改組為經合會：台灣從受援走向自主規劃",
+    "brief": "1963 年 9 月 1 日美援會改組為經合會；同年 12 月，李先生升任副主任委員，帶領台灣開始自主擘劃長遠的經濟藍圖。",
+    "detail": [
+     "1963 年 9 月 1 日，美援會正式改組為「國際經濟合作發展委員會」（簡稱經合會）；同年 12 月，李國鼎先生升任副主任委員。機構更名象徵著時代角色的轉變：工作重心從「運用美援」轉向「自主規劃發展」，台灣開始為自己的經濟未來繪製藍圖。",
+     "隨著職務升任，李先生參與決策的視野從單一計畫擴大到全國整體經濟布局，舉凡產業發展方向、人力培育規劃與資源配置原則，都納入他的通盤考量。"
+    ],
+    "why": "經合會的成立與李先生的升任，標誌著台灣經濟自主規劃時代的來臨。",
+    "src": ["中研院資料庫"]
+   },
+   {
+    "y": "1964",
+    "sub": "產業與民生",
+    "title": "設立五個研究中心與推動學童營養午餐：科研與民生並重",
+    "brief": "1964 年，李先生一手推動設立五個學術研究中心，同時大力推動學童營養午餐，產業升級與下一代的健康同受重視。",
+    "detail": [
+     "1964 年，李國鼎先生推動設立五個研究中心，同時在全台推動學童營養午餐。研究中心負責支援產業技術升級、培育研發人才；營養午餐則照顧學童的發育與健康，讓孩子們吃得飽、有體力專心讀書。兩項政策一重產業科研、一重基層民生，最能看出李先生的施政溫度與格局。",
+     "在李先生眼中，經濟發展除了數字增長，最終目的是提升全民福祉、建立互信祥和的社會——這份關懷，後來在「第六倫」的主張中得到了最完整的展現。"
+    ],
+    "why": "研究中心與營養午餐並行，說明李先生心中的國家發展是全面而溫暖的：產業進步與人民福祉相輔相成。",
+    "src": ["KT基金會年表"]
+   },
+   {
+    "y": "1965",
+    "sub": "接掌經濟部",
+    "major": true,
+    "title": "出任經濟部長：人口政策、職業教育與民營化並進",
+    "brief": "1965 年，李先生出任經濟部長，在任內推動人口政策、職業教育與部分國營事業移轉民營，為經濟起飛注入長久動力。",
+    "detail": [
+     "1965 年，李國鼎先生出任經濟部長。接下重任後，他在任內積極推動人口政策、職業教育以及部分國營事業移轉民營。三項政策環環相扣：讓人口成長與國家資源相配合、讓學校教育與產業需求緊密銜接、讓國營事業走入市場接受檢驗。",
+     "其中職業教育尤為關鍵。台灣經濟起飛既需要高級工程師，更需要大量技術純熟的基層技工。出身教育界的李先生深知學用落差的代價，遂將職業教育納入經濟建設的整體規劃，眼光極為深遠。"
+    ],
+    "why": "經濟部長任內的布局，展現了李先生整體規劃的長才：人口、教育與企業體制同步調整，台灣經濟才得以持續騰飛。",
+    "src": ["中研院資料庫", "孫震先生文稿"]
+   }
+  ]
+ },
+ {
+  "id": "era3",
+  "no": "第三階段",
+  "name": "部長時期",
+  "yrs": "1965 – 1976",
+  "from": 1965,
+  "to": 1976,
+  "color": "#1d5fa8",
+  "lede": "從經濟部長到財政部長，李先生執掌重要部會長達十一年。這是他權責最重、考驗也最嚴峻的時期：期間既有大刀闊斧的財稅現代化改革，也經歷了監察院因貸款案提出的彈劾、懲戒委員會的申誡，以及長年積勞成疾導致的心臟病住院。推動改革從來伴隨著風險承擔與健康付出；如實呈現這段歷程，更能看見李先生真實而令人敬佩的風骨。",
+  "events": [
+   {
+    "y": "1966",
+    "sub": "制度課責",
+    "title": "東亞紡織廠貸款案彈劾與申誡：如實記錄歷史考驗",
+    "brief": "1966 年，監察院因東亞紡織廠貸款案提出彈劾，懲戒委員會決定申誡處分。KT基金會年表如實記載，本年表亦照錄存真。",
+    "detail": [
+     "1966 年，監察院針對東亞紡織廠貸款案對李國鼎先生提出彈劾，公務員懲戒委員會隨後決定給予申誡處分。KT基金會年表如實記錄了這段經過，我們亦照實呈現，秉持不隱惡、不虛美的歷史態度。",
+     "當時政府協助民間企業融資，公私界線尚在摸索建立；監督機關依法提出彈劾，也反映出當時課責制度的運作。評價歷史人物貴在全面客觀：李先生推動改革的卓著貢獻，與經手案件所受的制度檢驗，同為真實人生的一部分。"
+    ],
+    "why": "如實記錄這段波折，讓李先生的生平更顯真實立體——在風浪中勇於任事、坦然面對制度檢驗，正是他令人敬重之處。",
+    "src": ["KT基金會年表"]
+   },
+   {
+    "y": "1969",
+    "sub": "接掌財政部",
+    "major": true,
+    "title": "出任財政部長：推動稅制與金融現代化",
+    "brief": "1969 年，李先生調任財政部長，推動布魯塞爾關稅分類法、成立財稅資料處理中心與中小企業銀行，全面推進財稅制度現代化。",
+    "detail": [
+     "1969 年，李國鼎先生出任財政部長，大刀闊斧推動多項財稅與金融現代化改革。主要建樹包括：採用國際通用的「布魯塞爾關稅分類法」，讓台灣貿易制度與世界接軌；成立「財稅資料處理中心」，率先引進電腦化作業處理稅務資料，大幅提升行政效率與稅負公平；推動設立「中小企業銀行」，為資金取得不易的中小企業打開融資活水。",
+     "這三項改革精神一貫：讓貿易接軌國際、讓稅務講求科學效率、讓基層中小企業獲得發展資金。李先生主持財政著重基礎制度升級，作風穩健而目光長遠。"
+    ],
+    "why": "財稅與金融改革的效益惠及全民：貿易往來更順暢、稅務更公平有效率、中小企業融資更便利，為台灣經濟注入強大活力。",
+    "src": ["中研院資料庫"]
+   },
+   {
+    "y": "1972",
+    "sub": "泰安街故居",
+    "title": "遷入泰安街宿舍：書房堆滿書籍，餐桌就是書桌",
+    "brief": "1972 年，李先生與夫人遷入台北市泰安街 2 巷 3 號。因書房藏書太滿、小書桌空間有限，李先生常在餐廳圓桌上批閱公文與寫作。",
+    "detail": [
+     "1972 年，李國鼎先生與夫人遷入台北市泰安街 2 巷 3 號（即日後的李國鼎故居）。據財政部財政史料陳列室記載：屋內書房堆滿了各類書籍與報告，原本的小書桌早已擺不下，李先生便常移到餐廳的圓桌上繼續批公文與寫作。堂堂財政部長的居所，陳設極為樸素，滿室書香與文稿就是最日常的風景。",
+     "這個溫暖的生活畫面，最能見證李先生的為人：身居高位卻生活簡樸，居家空間永遠優先留給思考與讀書。後來這座故居被指定為台北市定古蹟，保存下來的正是這份清廉自持、勤學不倦的風範。"
+    ],
+    "why": "泰安街故居是李先生生活哲學的真實見證——權位從未改變他簡樸的日常，書桌與餐桌之間，盡顯一代知識分子的風骨。",
+    "src": ["財政史料"]
+   },
+   {
+    "y": "1975",
+    "sub": "12 月",
+    "title": "積勞成疾心臟病住院：長年奉獻的健康代價",
+    "brief": "1975 年 12 月，李先生因心臟病入院治療長達一個半月。二十七年來日以繼夜為國操勞的代價，在此刻顯現。",
+    "detail": [
+     "1975 年 12 月，李國鼎先生因心臟病發入院治療，前後休養了一個半月。自 1948 年渡海來台算起，李先生在財經第一線連續奮戰了二十七年，歷經美援會、經合會、經濟部與財政部，幾乎不曾停下腳步。這場大病是身體發出的警訊，提醒世人再剛毅的建設者也有血肉之軀的極限。",
+     "這次住院也成為李先生生涯轉折的序幕。隔年他辭去繁重的財政部長職務，轉任行政院政務委員，從日常部務轉向跨部會的長遠擘劃，進而開啟了台灣科技與半導體產業的輝煌新頁。"
+    ],
+    "why": "住院的紀錄提醒我們，台灣經濟奇蹟的背後，寫著前輩們燃燒健康的無私付出；而這次職務轉換，也為台灣保留了推動科技轉型的關鍵領航者。",
+    "src": ["中研院資料庫"]
+   },
+   {
+    "y": "1976",
+    "sub": "6 月",
+    "major": true,
+    "title": "辭去財政部長轉任政務委員：開啟台灣高科技政策藍圖",
+    "brief": "1976 年 6 月，李先生辭去財政部長，調任行政院政務委員，專心從事跨部會協調與長遠規劃，確立了台灣發展高科技產業的國家方向。",
+    "detail": [
+     "1976 年 6 月，李國鼎先生辭去財政部長，調任行政院政務委員。政務委員負責跨部會政策協調，正適合超脫日常行政事務、通盤思考國家未來的發展方向。",
+     "2023 年總統府第一屆李國鼎獎致詞中特別回顧，李先生正是在政務委員任內確立了台灣的高科技發展政策，促成後來新竹科學園區的誕生。自此之後，李先生的工作重心從「追求經濟成長」跨入「推動產業升級」，帶領台灣從勞力密集加工業，一步步走向知識密集的高科技時代。"
+    ],
+    "why": "1976 年的轉任是台灣產業命運的重大轉捩點，新竹科學園區與半導體奇蹟的故事，從這裡正式揭開序幕。",
+    "src": ["中研院資料庫", "總統府 2023 致詞"]
+   }
+  ]
+ },
+ {
+  "id": "era4",
+  "no": "第四階段",
+  "name": "科技與半導體",
+  "yrs": "1976 – 1988",
+  "from": 1976,
+  "to": 1988,
+  "color": "#6d4fc2",
+  "lede": "這十二年是李先生一生最具傳奇色彩的黃金歲月，也是台灣產業成功轉型的關鍵時期。赴美國矽谷考察、召開第一次全國科技會議、訂頒科學技術發展方案、揭幕新竹科學園區、協助台積電創立——每一步都環環相扣、次序井然。當時台灣仍以勞力密集代工為主，工資上漲後優勢即將消退；李先生洞燭機先，在危機來臨前便鋪設好產業升級的道路。今日台灣在全球半導體供應鏈舉足輕重的地位，源頭正是在這十二年。",
+  "events": [
+   {
+    "y": "1977",
+    "sub": "矽谷考察",
+    "major": true,
+    "title": "親赴美國矽谷考察：孕育新竹科學園區的構想",
+    "brief": "1977 年，年近七十的李先生親赴美國矽谷考察，親眼見證高科技產業聚落的運作，孕育出設立新竹科學園區的構想。",
+    "detail": [
+     "1977 年，李國鼎先生遠赴美國矽谷考察。當時矽谷的半導體與電子產業正蓬勃群聚，大學、研究機構與新創企業比鄰而居，人才與技術交流極為頻繁。KT基金會年表記載，這趟考察之旅孕育了新竹科學園區的構想。",
+     "李先生此行帶著一個迫切的問題：隨著台灣工資上漲、勞力密集產業勢必外移，台灣下一階段的經濟支柱在哪裡？矽谷的經驗給了他清晰的答案——將高科技企業、研究機構與頂尖大學集中在同一座園區，讓知識與產業彼此滋養。返國後，他立刻展開行動：召開會議、訂定方案、籌設園區，步驟分明，展現了科學家推動政策的嚴謹魄力。"
+    ],
+    "why": "矽谷考察是台灣科技轉型的思想起點。李先生當時已近七十高齡，仍遠渡重洋虛心學習新科技，這份求知與遠見令人由衷敬佩。",
+    "src": ["KT基金會年表"]
+   },
+   {
+    "y": "1978",
+    "sub": "1 月 30 日",
+    "major": true,
+    "title": "召開第一次全國科技會議：確立科技立國戰略",
+    "brief": "1978 年 1 月 30 日至 2 月 2 日，第一次全國科學技術會議於臺北召開（經國家文化記憶庫歷史影像紀錄交叉核實），正式將科技發展定調為國家級戰略。",
+    "detail": [
+     "1978 年 1 月 30 日至 2 月 2 日，行政院國家科學委員會於臺北召開第一次全國科學技術會議（另中央研究院資料庫誤植為 1977 年，經比對孫震先生文稿、KT基金會年表，以及國家文化記憶庫收存之台灣電影文化公司 1978 年 1 月 30 日實地拍攝歷史影像紀錄，已確證召開時間為 1978 年 1 月 30 日）。",
+     "這場為期四天的會議意義非凡：由行政院院長蔣經國主持開幕，政府首長、公民營企業代表及海內外專家學者五百餘人齊聚一堂，圍繞「科學技術發展與國家建設」主題研商人才培育與產業升級。方向定調之後，具體方案、研發預算與科學園區才得以順利推動，開啟了台灣從「代工製造」邁向「自主研發」的轉型之路。"
+    ],
+    "why": "全國科技會議是政策定調的總樞紐：方向既定，後續的方案與園區方能水到渠成。",
+    "src": ["孫震先生文稿", "KT基金會年表", "國家文化記憶庫"]
+   },
+   {
+    "y": "1979",
+    "sub": "5 月",
+    "title": "訂頒科學技術發展方案：將願景落實為具體行動",
+    "brief": "1979 年 5 月，行政院正式訂頒《科學技術發展方案》，承接科技會議結論，將發展藍圖化為具體可行的施政計畫。",
+    "detail": [
+     "1979 年 5 月，行政院正式訂頒《科學技術發展方案》，明定重點發展領域、資源分配與各部會執行責任（孫震先生文稿與KT基金會年表均明確記載此一年月）。",
+     "國家建設不能只靠口號，必須依靠會議、方案、預算與執行機構一步步落實。從 1977 年矽谷考察、1978 年科技會議、1979 年發展方案到 1980 年科學園區揭幕，節奏緊湊、環環相扣，充分展現了李先生「提出構想、擬訂計畫、徹底執行」的辦事功力。"
+    ],
+    "why": "《科學技術發展方案》展現了李先生卓越的執行力——他有前瞻願景，也能將願景拆解為政府機關可落實運作的制度藍圖。",
+    "src": ["孫震先生文稿", "KT基金會年表"]
+   },
+   {
+    "y": "1980",
+    "sub": "12 月",
+    "major": true,
+    "title": "新竹科學園區正式揭幕：矽谷夢想在台灣落地生根",
+    "brief": "1980 年 12 月，新竹科學園區正式揭幕。從矽谷考察到園區開幕僅僅三年多，台灣高科技產業從此擁有了深耕茁壯的基地。",
+    "detail": [
+     "1980 年 12 月，新竹科學園區正式揭幕。回顧這段歷程：1977 年矽谷考察孕育構想、1978 年全國科技會議定調、1979 年科技發展方案頒布、1980 年園區揭幕，脈絡完整清晰。",
+     "科學園區為台灣帶來了具體的改變：土地、廠房、人才與研究機構集中一處，企業彼此支援，更讓無數海外學人看見返台創業的希望。其後數十年間，新竹科學園區成長為全球半導體與電子產業的重鎮，支撐起無數台灣家庭的生計與榮耀。"
+    ],
+    "why": "新竹科學園區是李先生留給台灣最珍貴的資產之一，向世界證明了台灣能憑藉知識與技術立足國際舞台。",
+    "src": ["KT基金會年表", "總統府 2023 致詞"]
+   },
+   {
+    "y": "1987",
+    "sub": "2 月",
+    "major": true,
+    "title": "協助台積電成立：扶植一家公司，開創整座護國神山",
+    "brief": "1987 年 2 月，台灣積體電路製造公司（台積電）成立，由張忠謀先生出任董事長，李先生在背後全力奔走、籌措資金促成其事。",
+    "detail": [
+     "1987 年 2 月，台灣積體電路製造公司（台積電）正式成立，張忠謀先生擔任董事長。KT基金會年表與總統府 2023 年致詞均回顧，李國鼎先生當年曾為半導體公司四處奔走、協助募款與政策協調，功在奠基。",
+     "如今回望 1987 年，晶圓代工模式尚屬全球首創、前途未卜，李先生卻願意全力力挺，眼光與擔當令人折服。張忠謀先生日後感念「沒有李國鼎，就沒有台積電」，道盡了創立之初那份雪中送炭的情誼。"
+    ],
+    "why": "促成台積電誕生，是李先生科技政策最輝煌的結晶——扶植一家企業，進而改寫台灣在全球科技版圖的地位。",
+    "src": ["KT基金會年表", "總統府 2023 致詞"]
+   },
+   {
+    "y": "1988",
+    "sub": "光榮退休",
+    "title": "公職退休：四十年無私奉獻的圓滿句點",
+    "brief": "1988 年，李先生自行政院政務委員任內退休，結束長達四十年的公職生涯。退休後陸續獲頒國內外十二所大學榮譽博士，一生清廉，沒有一張股票與自有房產。",
+    "detail": [
+     "1988 年，李國鼎先生正式退休。從 1948 年渡海來台至 1988 年退休，他在公職崗位上整整奉獻了四十年，歷經財經建設、部會首長與科技轉型三大時代。退休後，他陸續獲頒國內外十二所大學榮譽博士學位（經比對KT基金會年表列出的十三項榮譽頭銜，扣除 1991 年劍橋大學榮譽院士後，正好為十二所榮譽博士，與中研院資料庫完全相符）。",
+     "十二頂榮譽博士帽，代表國際學術界對他超越一國政務的崇高敬意。更令人動容的是，孫震先生在文稿中寫道：李先生一生清廉自持，退休時「沒有一張股票，也沒有自己的房子」。卸下公職後，他腳步不停，全心投入「第六倫」與企業倫理的推廣，將關懷從產業升級延伸到社會人心的重建。"
+    ],
+    "why": "退休是公職生涯的圓滿句點，但他的影響力仍持續擴展；一生無股票、無私產的清廉風骨，更為後世樹立了永遠的典範。",
+    "src": ["中研院資料庫", "KT基金會年表"]
+   }
+  ]
+ },
+ {
+  "id": "era5",
+  "no": "第五階段",
+  "name": "第六倫與企業倫理",
+  "yrs": "1981 – 2009",
+  "from": 1981,
+  "to": 2009,
+  "color": "#b7791f",
+  "parallel": true,
+  "lede": "這條時間線與李先生的公職歲月並行重疊，值得我們單獨細讀。當李先生帶領台灣走向經濟富裕與高科技起飛時，他敏銳地察覺到另一個隱憂：物質生活富裕了，但人與人之間、個人與社會大眾之間，該靠什麼維繫信任？傳統儒家「五倫」規範的是家人、親友等熟人之間的關係；然而在現代都市社會裡，我們每天都與無數陌生人、公共環境和社會制度打交道，這層「群我關係」急需新的倫理準則。李先生給出的答案，就是「第六倫」。",
+  "events": [
+   {
+    "y": "1981",
+    "sub": "首倡第六倫",
+    "major": true,
+    "title": "倡議「第六倫」：建立個人與社會大眾之間的群我倫理",
+    "brief": "1981 年，李先生正式提出「第六倫」，在傳統五倫之外，增添個人與陌生人、群體及社會之間的倫理規範，稱為「群我一倫」。",
+    "detail": [
+     "1981 年 3 月，李國鼎先生先在中國社會學社年會演講，隨後於《聯合報》發表專文，正式倡議「第六倫」。傳統儒家五倫（君臣、父子、夫婦、兄弟、朋友）規範的是血緣與私人交情；而在現代工商業社會中，個人對陌生人、公共環境與社會大眾同樣負有責任。李先生主張增添「第六倫（群我關係）」：要求每個人守本分、不侵犯別人的利益，將先賢「盡己之謂忠，推己及人之謂恕」的忠恕之道，推廣到素昧平生的社會大眾。",
+     "第六倫規範個人公德（如不亂丟垃圾、遵守交通秩序、愛惜公物），也要求企業在追求利潤的同時，必須對員工、顧客、環境與社會負責。孫震先生兩篇懷念文稿皆以〈李國鼎與第六倫〉為題，足見這是李先生晚年最深切的思想關懷：經濟與科技的最終目的，是為了成就一個有秩序、有溫度、彼此信任的現代社會。"
+    ],
+    "why": "第六倫是李先生留給台灣最寶貴的精神遺產：物質富足之後，唯有建立對陌生大眾的公德與信任，國家才能真正邁向現代化。",
+    "src": ["孫震先生文稿"]
+   },
+   {
+    "y": "1991",
+    "sub": "成立促進會",
+    "title": "創立中華民國群我倫理促進會：將理念化為社會運動",
+    "brief": "1991 年，李先生發起成立「中華民國群我倫理促進會」，親自擔任首屆理事長，將第六倫從個人倡議推向有組織的社會運動。",
+    "detail": [
+     "1991 年 4 月，李國鼎先生在產學界友人支持下成立「中華民國群我倫理促進會」，並親任第一屆理事長。李先生做事向來講究組織落實：理念既已提出，便成立專責機構推動，透過《孫越時間》電視短片、創作〈推愛〉主題曲與舉辦座談，以「推我心，愛別人」為號召，讓群我倫理走入尋常百姓家，也成為台灣最早提倡企業倫理的民間組織。",
+     "這一年李先生已經八十一歲、退休三年，卻依然為了社會風氣與人際信任四處奔走。這份退而不休的熱忱，源於他深切的信念：台灣經濟與科技站穩腳步後，倫理與信任就是下一階段最重要的功課。"
+    ],
+    "why": "促進會的成立證明，第六倫在李先生心中，是他以推動產業同樣的毅力與組織方法認真耕耘的社會志業。",
+    "src": ["孫震先生文稿"]
+   },
+   {
+    "y": "2001",
+    "sub": "– 2021",
+    "title": "啟動台灣社會信任調查：用科學數據追蹤社會互信",
+    "brief": "2001 年至 2021 年間，群我倫理促進會持續舉辦「台灣社會信任調查」，跨越李先生身後二十年，用實證數據檢驗群我關係的成長。",
+    "detail": [
+     "2001 年起，群我倫理促進會定期舉辦「台灣社會信任調查」，測量民眾對「社會上大部分的人（陌生大眾）」以及各類社會角色的信任程度。物理學者出身的李先生，連推動倫理建設也講求科學實證——社會信任既然是目標，就應該用客觀數據長期追蹤變化。",
+     "這項調查始於 2001 年（正是李先生辭世之年），一路持續至 2021 年，跨越他身後二十年而未曾中斷。調查結果顯示，台灣民眾對陌生大眾的信任度在二十年間穩步提升，印證了李先生當年的期許正一步步在台灣社會開花結果。"
+    ],
+    "why": "社會信任調查將抽象的倫理主張轉化為可追蹤的科學指標，體現了李先生一貫以科學眼光關懷社會的方法。",
+    "src": ["孫震先生文稿"]
+   },
+   {
+    "y": "2004",
+    "sub": "校園紮根",
+    "title": "推動企業倫理教育紮根計畫：讓誠信品格從校園發芽",
+    "brief": "2004 年，企業倫理教育紮根計畫正式展開，獎助大學商管學院教師開發個案與教學，將企業倫理與誠信教育深植年輕世代心中。",
+    "detail": [
+     "2004 年，企業倫理教育紮根計畫正式啟動，鼓勵大學商管院系教師投入企業倫理教學與本土個案研究。所謂「紮根」，就是希望在年輕學子踏入職場之前，便培養出誠實守信、尊重他人、兼顧社會與環境責任的觀念，日後進入企業自然能成為正向文化的種子。",
+     "這項計畫與李先生早年執教、推動職業教育的理念一脈相承：改變社會最根本的途徑在於教育。計畫在李先生辭世三年後展開，顯示他的思想已凝聚成眾人接棒的長期事業。"
+    ],
+    "why": "紮根計畫將第六倫從企業界延伸到大學校園，讓誠信與公德成為下一代青年人的基本素養，影響極為深遠。",
+    "src": ["孫震先生文稿"]
+   },
+   {
+    "y": "2009",
+    "sub": "薪火相傳",
+    "title": "成立中華企業倫理教育協進會：理念的永續傳承",
+    "brief": "2009 年，中華企業倫理教育協進會正式成立，串聯全台大專院校師資，讓李先生倡議的第六倫與企業倫理在身後持續發光。",
+    "detail": [
+     "2009 年，由孫震先生、許士軍先生與眾多熱心學者共同發起成立「中華企業倫理教育協進會」，作為全國大學院校交流企業倫理教學的平台。回顧這條歷程：1981 年李先生提出第六倫、1991 年成立群我倫理促進會、2001 年展開社會信任調查、2004 年推動校園紮根計畫、2009 年成立協進會——前後二十八年，在李先生辭世後依然生生不息。",
+     "這條平行線與李先生的公職生涯精神完全一致：看見社會問題、提出前瞻構想、建立組織制度、長期堅持推動。公職歲月造就了台灣的產業與制度，第六倫則守護著台灣的人心與信任。"
+    ],
+    "why": "協進會的成立，標誌著第六倫已從李先生個人的思想，轉化為台灣高等教育與產業界共同守護的長遠事業。",
+    "src": ["孫震先生文稿"]
+   }
+  ]
+ },
+ {
+  "id": "era6",
+  "no": "第六階段",
+  "name": "退休、身後與評價",
+  "yrs": "1988 – 2023",
+  "from": 1988,
+  "to": 2023,
+  "color": "#a33d4e",
+  "lede": "最後這個階段，記錄的是歷史評價的沉澱與延續。「科技教父」的尊稱、泰安街故居指定為市定古蹟、以及以李先生之名設立的「李國鼎獎」頒予張忠謀先生——人物一生的功績與風範，往往在歲月沉澱後看得最為真切。這條時間軸延伸至 2023 年，而李先生留給台灣的故事，至今仍在繼續書寫。",
+  "events": [
+   {
+    "y": "1994",
+    "sub": "國家表彰",
+    "major": true,
+    "title": "獲頒一等景星勳章與「科技教父」美譽：社會的崇高肯定",
+    "brief": "1994 年，李先生獲李登輝總統頒授一等景星勳章，並博得「科技教父」美譽，國家與社會對其一生貢獻給予最高肯定。",
+    "detail": [
+     "1994 年，李國鼎先生獲李登輝總統頒授「一等景星勳章」，並獲得「科技教父」的崇高美譽。勳章代表國家正式的最高表彰，而「科技教父」則是台灣社會發自內心的尊稱——因為台灣高科技產業無數關鍵人物與企業的崛起，背後都離不開李先生當年的扶持與擘劃。",
+     "這一年李先生八十四歲、退休已六年。當年播下的科學園區與半導體種子已長成參天大樹，歷史的評價於此正式定型。"
+    ],
+    "why": "勳章與「科技教父」的稱號，是時代對李先生一生奉獻的總結：他是台灣科技奇蹟無可取代的奠基者。",
+    "src": ["中研院資料庫"]
+   },
+   {
+    "y": "1997",
+    "sub": "鶼鰈情深",
+    "title": "夫人宋競雄女士辭世：六十年患難相守的告別",
+    "brief": "1997 年，李夫人宋競雄女士辭世。從 1937 年武昌戰火中成婚算起，夫婦倆攜手走過整整一甲子的歲月。",
+    "detail": [
+     "1997 年，李國鼎先生的結髮妻子宋競雄女士辭世。兩人於 1937 年在武昌戰火中成婚，隨後一同經歷八年抗戰搬家十三次、渡海來台住進簡陋的公司宿舍、在後院養雞貼補家用，直到泰安街故居裡相伴讀書寫作的晚年。整整六十年的婚姻，涵蓋了李先生幾乎全部的成年人生。",
+     "財政部財政史料陳列室以「結褵六十載」記錄這段深情。四個字背後，是一位賢內助在動盪年代持家理務、默默支持丈夫全心報國的一生。感念李先生的成就時，我們也永遠銘記宋女士在背後的溫柔奉獻。"
+    ],
+    "why": "宋女士的離世象徵著一個時代的落幕，而夫婦倆一甲子患難與共的深情，是整部年表中最溫暖動人的一頁。",
+    "src": ["財政史料"]
+   },
+   {
+    "y": "2001",
+    "sub": "5 月 31 日",
+    "major": true,
+    "title": "病逝台大醫院：九十一歲餘光輝人生的謝幕",
+    "brief": "2001 年 5 月 31 日，李先生安詳病逝於台大醫院，享壽九十二歲（依虛歲計，足歲為九十一歲餘），留給台灣永恆的資產。",
+    "detail": [
+     "2001 年 5 月 31 日，李國鼎先生安詳逝世於台大醫院，享壽九十二歲（按出生與辭世日期計算，足歲為九十一歲餘，九十二歲為傳統虛歲）。李先生辭世之際，台灣半導體產業已穩居世界舞台核心，新竹科學園區成為全球矚目的科技重鎮；親眼見證自己一生的布局開花結果，是一位改革者最難得的福分。",
+     "回顧李先生的一生：物理學者、教師、財經首長、科技政策奠基者、第六倫倡議者——身分雖多，精神始終如一，就是以科學求真的態度與無私的公心為社會解決問題。哲人雖已遠去，但他建立的園區、制度與精神理念，至今仍在台灣日夜運轉。"
+    ],
+    "why": "李先生的辭世讓台灣失去了一位偉大的建築師，但他留下的有形建設與無形風範，至今仍深深守護著這座島嶼。",
+    "src": ["KT基金會年表", "財政史料"]
+   },
+   {
+    "y": "2003",
+    "sub": "1 月 20 日",
+    "title": "泰安街故居公告為市定古蹟：清廉風範成為公共文化資產",
+    "brief": "2003 年 1 月 20 日，李先生居住近三十年的泰安街故居公告為台北市市定古蹟，讓後人得以親身走進他簡樸的生活日常。",
+    "detail": [
+     "2003 年 1 月 20 日，李國鼎先生位於台北市泰安街 2 巷 3 號的故居，正式公告為台北市市定古蹟。這座宅邸是李先生自 1972 年居住至晚年的家，書房裡滿滿的藏書、以及移到餐廳圓桌上寫作的身影，自此獲得完整保存，成為後人認識李先生最親切的窗口。",
+     "古蹟保存的深意，在於它所承載的生活態度：一位主持國家財經與科技大政的領袖，居所卻如此樸實無華。走進故居的人都能深刻體會，知識、節儉與公心才是人生真正的財富。"
+    ],
+    "why": "故居列為古蹟，為李先生的清廉與勤學留下了可親可觸的見證，讓年輕一代得以走進他的日常，感受前輩的風骨。",
+    "src": ["財政史料"]
+   },
+   {
+    "y": "2023",
+    "sub": "11 月 9 日",
+    "major": true,
+    "title": "第一屆「李國鼎獎」頒予張忠謀先生：跨越三十六年的歷史對話",
+    "brief": "2023 年 11 月 9 日，第一屆李國鼎獎頒獎典禮舉行，首屆殊榮頒予台積電創辦人張忠謀先生，見證台灣半導體三十六年的輝煌傳承。",
+    "detail": [
+     "2023 年 11 月 9 日，第一屆「李國鼎獎」頒獎典禮隆重舉行，獎項頒予台積電創辦人張忠謀先生。以李國鼎先生之名設立獎項，並頒給他當年一手扶持創立的台積電創辦人，這份安排本身就是歷史最動人的回聲——1987 年李先生協助台積電成立，三十六年後，他的名字成為表彰台灣科技最高成就的象徵。蔡英文總統在致詞時特別引述張忠謀先生的話：「沒有李國鼎，就沒有台積電。」",
+     "致詞中也提到 2023 年當時台灣先進製程晶片佔全球逾七成等產業成果，這些數據正反映了李先生身後台灣半導體持續茁壯的榮景。",
+     "我們的時間軸在此暫告一段落，但台灣半導體仍在運轉、科學園區仍在創新、第六倫仍在社會中發芽，李國鼎先生的故事，依然在每一位台灣人的生活中繼續書寫。"
+    ],
+    "why": "李國鼎獎的設立與頒發，完成了跨越三十六年的歷史對話，也宣告李國鼎先生的精神已成為台灣科技與人文永遠的燈塔。",
+    "src": ["總統府 2023 致詞"]
+   }
+  ]
+ }
+];
+
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const T0=1910, T1=2023, SPAN=T1-T0;
+
+const segHTML = era => `<button type="button" class="seg" style="--c:${era.color};flex:0 0 ${((era.to-era.from)/SPAN*100).toFixed(2)}%" data-goto="${era.id}" aria-label="前往${era.name}"><span class="s-name">${era.name}</span><span class="s-yrs">${era.from}–${era.to}</span></button>`;
+
+document.getElementById("trackMain").innerHTML = ERAS.filter(e=>!e.parallel).map(segHTML).join("");
+const par = ERAS.find(e=>e.parallel);
+document.getElementById("trackPar").innerHTML = `<div class="seg ghost" style="flex:0 0 ${((par.from-T0)/SPAN*100).toFixed(2)}%"></div>${segHTML(par)}<div class="seg ghost" style="flex:1"></div>`;
+
+document.getElementById("navIn").innerHTML =
+  ERAS.map(e=>`<button type="button" class="pill era-pill" data-goto="${e.id}">${e.name}</button>`).join("") +
+  `<span class="spacer"></span>` +
+  `<button type="button" class="pill filter on" data-filter="all">全部顯示</button>` +
+  `<button type="button" class="pill filter" data-filter="major">重要里程碑</button>` +
+  `<button type="button" class="pill" id="toggleAll">全部展開閱讀</button>`;
+
+document.getElementById("eras").innerHTML = ERAS.map(era => {
+  const evs = era.events.map(ev => {
+    const flags = (ev.major?`<span class="flag">里程碑</span>`:"") + (ev.warn?`<span class="flag warnf">⚠ 待考證</span>`:"");
+    const tags = ev.src.map(s=>`<span class="tag src">出處 · ${esc(s)}</span>`).join("") + (ev.warn?`<span class="tag warn">史料記載略有出入，保留兩說</span>`:"");
+    const isOpen = !!ev.major;
+    return `<article class="ev rv${ev.major?" major":""}" data-major="${ev.major?1:0}" data-warn="${ev.warn?1:0}">` +
+      `<div class="when">${ev.y}${ev.sub?`<small>${ev.sub}</small>`:""}</div>` +
+      `<span class="node" aria-hidden="true"></span>` +
+      `<div class="card${isOpen?" open":""}">` +
+      `<button type="button" class="card-btn" aria-expanded="${isOpen?"true":"false"}">` +
+      `<span class="t"><span class="title">${flags}${esc(ev.title)}</span><span class="brief">${esc(ev.brief)}</span></span>` +
+      `<span class="chev-wrap"><span class="chev-text">${isOpen?"收合":"詳閱"}</span><span class="chev-icon" aria-hidden="true">▾</span></span></button>` +
+      `<div class="detail"><div class="detail-in"><div class="detail-body">` +
+      ev.detail.map(p=>`<p>${esc(p)}</p>`).join("") +
+      (ev.why?`<div class="why"><p class="why-lab">歷史意義與啟發</p><p>${esc(ev.why)}</p></div>`:"") +
+      `<div class="tags">${tags}</div></div></div></div></div></article>`;
+  }).join("");
+  return `<section class="era" id="${era.id}" style="--c:${era.color}">` +
+    `<div class="era-head rv"><span class="e-dot" aria-hidden="true"></span>` +
+    `<div class="e-no">${era.no}${era.parallel?" · 平行主線":""}</div>` +
+    `<h2>${era.name}</h2><div class="e-yrs">${era.yrs}</div>` +
+    `<p class="e-lede">${era.lede}</p></div>${evs}</section>`;
+}).join("");
+
+/* Font size switcher */
+const fsBtns = document.querySelectorAll(".fs-btn");
+function setFontSize(size){
+  document.documentElement.classList.remove("fs-md","fs-lg","fs-xl");
+  document.documentElement.classList.add("fs-" + size);
+  fsBtns.forEach(b => {
+    const active = b.dataset.fs === size;
+    b.classList.toggle("on", active);
+    b.setAttribute("aria-pressed", active ? "true" : "false");
+  });
+  syncStickyOffset();
+  requestAnimationFrame(updateSpine);
+}
+fsBtns.forEach(btn => btn.addEventListener("click", () => setFontSize(btn.dataset.fs)));
+
+/* Card toggle */
+document.querySelectorAll(".card-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const card = btn.closest(".card");
+    const open = card.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    const txt = btn.querySelector(".chev-text");
+    if(txt) txt.textContent = open ? "收合" : "詳閱";
+  });
+});
+
+let allOpen = false;
+document.getElementById("toggleAll").addEventListener("click", function() {
+  allOpen = !allOpen;
+  document.querySelectorAll(".ev:not(.hidden) .card").forEach(c => {
+    c.classList.toggle("open", allOpen);
+    const btn = c.querySelector(".card-btn");
+    btn.setAttribute("aria-expanded", allOpen ? "true" : "false");
+    const txt = btn.querySelector(".chev-text");
+    if(txt) txt.textContent = allOpen ? "收合" : "詳閱";
+  });
+  this.textContent = allOpen ? "全部收合" : "全部展開閱讀";
+});
+
+document.querySelectorAll("[data-goto]").forEach(el => {
+  el.addEventListener("click", () => {
+    document.getElementById(el.dataset.goto)?.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+});
+
+document.querySelectorAll("[data-filter]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-filter]").forEach(b=>b.classList.remove("on"));
+    btn.classList.add("on");
+    const f = btn.dataset.filter;
+    let anyVisible = false;
+    document.querySelectorAll(".era").forEach(era => {
+      let eraVisible = false;
+      era.querySelectorAll(".ev").forEach(ev => {
+        const show = f==="all" || (f==="major" && ev.dataset.major==="1") || (f==="warn" && ev.dataset.warn==="1");
+        ev.classList.toggle("hidden", !show);
+        if(show){ eraVisible = true; ev.classList.add("in"); }
+      });
+      era.classList.toggle("hidden", !eraVisible);
+      if(eraVisible) anyVisible = true;
+    });
+    document.getElementById("emptyMsg").classList.toggle("show", !anyVisible);
+    requestAnimationFrame(updateSpine);
+  });
+});
+
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+}, {threshold:.12});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+document.querySelectorAll("[data-count]").forEach(el => {
+  const target = +el.dataset.count;
+  if(reduced){ el.textContent = target; return; }
+  let t0 = null;
+  const step = ts => {
+    if(!t0) t0 = ts;
+    const p = Math.min((ts-t0)/1100, 1);
+    el.textContent = Math.round(target * (1-Math.pow(1-p,3)));
+    if(p<1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+});
+
+const wrap = document.getElementById("tlWrap"), fill = document.getElementById("spineFill");
+const evs = [...document.querySelectorAll(".ev")];
+const eraSecs = [...document.querySelectorAll(".era")];
+const eraPills = [...document.querySelectorAll(".era-pill")];
+let ticking = false;
+
+function updateSpine() {
+  ticking = false;
+  const r = wrap.getBoundingClientRect(), mid = innerHeight * 0.55;
+  fill.style.height = Math.max(0, Math.min(r.height, mid - r.top)) + "px";
+  evs.forEach(ev => {
+    if(!ev.classList.contains("hidden")) ev.classList.toggle("lit", ev.getBoundingClientRect().top + 30 < mid);
+  });
+  let current = null;
+  eraSecs.forEach(s => {
+    if(!s.classList.contains("hidden") && s.getBoundingClientRect().top < innerHeight*0.4) current = s.id;
+  });
+  eraPills.forEach(p => p.classList.toggle("on", p.dataset.goto===current));
+}
+
+const a11yBar = document.querySelector(".a11y-bar");
+function syncStickyOffset() {
+  if(a11yBar) document.documentElement.style.setProperty("--a11y-h", a11yBar.offsetHeight + "px");
+}
+syncStickyOffset();
+addEventListener("scroll", () => { if(!ticking){ ticking = true; requestAnimationFrame(updateSpine); } }, {passive:true});
+addEventListener("resize", () => { syncStickyOffset(); updateSpine(); });
+updateSpine();
+</script>
+<div class="qw-next"><a href="adam-smith-meets-confucius.html">下一頁：<b>孫震校長的東西方線</b><br>孫震先生以孔子與亞當・史密斯兩條線，說明李國鼎先生群我倫理的思想基礎。</a></div>
+</body>
+</html>
