@@ -17,17 +17,18 @@
 body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:#ffffff;color:var(--ink);font-size:var(--fs);line-height:1.75;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 button{font:inherit;cursor:pointer;min-height:40px;color:var(--ink)}
 button:focus-visible,input:focus-visible{outline:3px solid #e85d8a;outline-offset:2px}
-.topbar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:2px solid #f3dfe9;display:flex;align-items:center;gap:.6rem;padding:.45rem 1rem;flex-wrap:wrap}
+.topbar{position:sticky;top:0;z-index:60;background:#fff;border-bottom:2px solid #f3dfe9;display:flex;align-items:center;gap:.6rem;padding:.45rem 1rem;flex-wrap:wrap}
 .topbar b{color:var(--plum);font-size:.95em}
 .topbar .sp{flex:1}
 .fsbtn{border:2px solid var(--Dborder);background:#fff;border-radius:999px;padding:.15rem .8rem;font-weight:700;color:var(--D)}
 .fsbtn.on{background:var(--Dsoft);color:var(--D);border-color:var(--D);box-shadow:var(--shadow-sm)}
 .wrap{max-width:1460px;margin:0 auto;padding:1rem}
-h1{font-size:1.9em;line-height:1.3;margin:.4rem 0 .3rem;color:var(--plum)}
+.wrap.common{padding-bottom:.35rem}.wrap.main{padding-top:.35rem}
+h1{font-size:1.45em;line-height:1.35;margin:.15rem 0 .3rem;color:var(--plum)}
 .lead{color:var(--mut);margin:.2rem 0 1rem}
-.brief{background:#fdf6fa;border:2px solid #f3dfe9;border-radius:20px;padding:1.1rem 1.25rem;margin:.6rem 0 1.2rem;box-shadow:var(--shadow-sm)}
-.brief p{margin:.55rem 0;color:var(--ink)}
-.brief p:first-child{margin-top:0;font-size:1.06em}
+.brief{background:#fdf6fa;border:2px solid #f3dfe9;border-radius:16px;padding:.75rem 1rem;margin:.35rem 0 .2rem;box-shadow:var(--shadow-sm);font-size:.86em;line-height:1.65}
+.brief p{margin:.38rem 0;color:var(--ink)}
+.brief p:first-child{margin-top:0}
 .brief p:last-child{margin-bottom:0}
 h2{font-size:1.35em;color:var(--plum);margin:1.8rem 0 .6rem;border-bottom:4px solid #f6c9d8;padding-bottom:.3rem;border-radius:2px}
 h3{margin:.2rem 0 .4rem;color:var(--plum)}
@@ -106,9 +107,7 @@ footer b{color:var(--plum)}
 .gC .fullind{background:#fff;border-color:var(--Cborder)}
 .gD .fullind{background:#fff;border-color:var(--Dborder)}
 .gA .go{color:var(--A)}.gB .go{color:var(--B)}.gC .go{color:var(--C)}.gD .go{color:var(--D)}
-.stick{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 6px 20px rgba(122,84,120,.10)}
-.stick .topbar{position:static}
-.tabs{display:flex;flex-wrap:wrap;gap:.5rem;padding:.6rem 1rem;background:#fff;border-bottom:2px solid #f3dfe9}
+.tabs{position:sticky;top:var(--barh,54px);z-index:55;display:flex;flex-wrap:wrap;gap:.5rem;padding:.6rem 1rem;background:#fff;border-bottom:2px solid #f3dfe9;box-shadow:0 6px 20px rgba(122,84,120,.08)}
 .tab{flex:1 1 13rem;min-height:54px;padding:.5rem 1.15rem;border:2.5px solid;border-radius:18px;background:#fff;color:var(--plum);font-weight:900;font-size:1.05em;line-height:1.35;box-shadow:var(--shadow-sm)}
 .tab[data-tab=doc]{border-color:var(--Bborder)}
 .tab[data-tab=map]{border-color:var(--Aborder)}
@@ -157,7 +156,7 @@ a.syllink{display:inline-block;background:var(--Asoft);color:var(--A);border:2px
  .indgrid{grid-template-columns:1fr}
  .cell:empty{display:none}
  .cell::before{content:attr(data-y);font-weight:900;color:var(--plum);font-size:.9em;grid-column:1/-1}
- h1{font-size:1.55em}
+ h1{font-size:1.3em}
 }
 @media(max-width:520px){.endpoints{grid-template-columns:1fr}}
 /* 課程地圖：年級直排 × 四主題橫排 */
@@ -194,12 +193,10 @@ a.syllink{display:inline-block;background:var(--Asoft);color:var(--A);border:2px
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<div class="stick"><div class="topbar"><b>字體大小</b>
+<div class="topbar" id="topbar"><b>字體大小</b>
 <button class="fsbtn" data-fs="16">小</button><button class="fsbtn on" data-fs="18">中</button><button class="fsbtn" data-fs="21">大</button>
 <span class="sp"></span><span style="font-size:.88em;color:var(--mut)">國立高雄大學資訊管理學系・大學部課程表（114 學年度第 2 學期起入學全適用）</span></div>
-<nav class="tabs" role="tablist" aria-label="主要頁籤"><button type="button" class="tab on" data-tab="doc" role="tab" aria-selected="true">一、AI 能力互動地圖</button><button type="button" class="tab" data-tab="map" role="tab" aria-selected="false">二、高雄大學資管系課程地圖</button><button type="button" class="tab" data-tab="ind" role="tab" aria-selected="false">三、AI 指標與核心能力</button></nav></div>
-
-<div class="wrap">
+<div class="wrap common">
 <h1>國立高雄大學資管系－課程與 AI 能力互動地圖</h1>
 <div class="brief">
 <p>人工智慧正在改變知識的生產方式，也改變專業人才被期待的模樣。當工具能即時生成答案、撰寫程式、分析資料，大學的角色不再只是傳授知識，而是培養學生在 AI 協作中仍能提出問題、作出判斷、承擔責任，成為值得信任的專業人才。</p>
@@ -208,6 +205,9 @@ a.syllink{display:inline-block;background:var(--Asoft);color:var(--A);border:2px
 <p>高雄大學資訊管理學系以這份圖像為座標，將系上專業課程、AI 能力與人才培育連成一體，進行課程的提升：我們逐課檢視課程大綱，確認能力在教學目標、課程內容與評量中的實質位置，並以最必要的底線——使用 AI 要揭露、AI 產出要查證、選擇與責任在人——作為每門課共同守住的起點，讓 AI 融入專業學習，而不是停留在用詞上的對應。</p>
 <p>這張互動地圖呈現本系大學部課程與 AI 能力的對應全貌，供開課老師以終為始規劃課程，也供外界理解本系的人才培育方向。我們希望這樣的課程提升能逐步累積，成為 AI 時代專業人才培養的示範。</p>
 </div>
+</div>
+<nav class="tabs" id="tabs" role="tablist" aria-label="主要頁籤"><button type="button" class="tab on" data-tab="doc" role="tab" aria-selected="true">一、AI 能力互動地圖</button><button type="button" class="tab" data-tab="map" role="tab" aria-selected="false">二、高雄大學資管系課程地圖</button><button type="button" class="tab" data-tab="ind" role="tab" aria-selected="false">三、AI 指標與核心能力</button></nav>
+<div class="wrap main">
 
 
 <section class="panel" id="panel-doc">
@@ -489,8 +489,10 @@ function showTab(name){
  document.querySelectorAll(".tab[data-tab]").forEach(function(b){
   var on=b.dataset.tab===name;b.classList.toggle("on",on);b.setAttribute("aria-selected",on);
  });
- window.scrollTo(0,0);
+ var t=$("tabs"),y=t.getBoundingClientRect().top+window.scrollY-$("topbar").offsetHeight;
+ window.scrollTo(0,Math.max(0,y));
 }
+function syncBar(){document.documentElement.style.setProperty("--barh",$("topbar").offsetHeight+"px")}
 function showGroup(g){
  document.querySelectorAll(".subtab[data-g]").forEach(function(b){
   var on=b.dataset.g===g;b.classList.toggle("on",on);b.setAttribute("aria-selected",on);
@@ -506,7 +508,7 @@ document.addEventListener("click",function(e){
  if(gt){showTab(gt.dataset.goto);return}
  var fs=e.target.closest(".fsbtn");
  if(fs){document.documentElement.style.setProperty("--fs",fs.dataset.fs+"px");
-   document.querySelectorAll(".fsbtn").forEach(function(b){b.classList.toggle("on",b===fs)});return}
+   document.querySelectorAll(".fsbtn").forEach(function(b){b.classList.toggle("on",b===fs)});requestAnimationFrame(syncBar);return}
  var ep=e.target.closest(".ep");
  if(ep){state.g=(state.g===ep.dataset.g?"":ep.dataset.g);state.ind="";showTab("map");loadData().then(function(){if(built.map)refresh()});return}
  var chip=e.target.closest(".chip[data-k]");
@@ -520,6 +522,7 @@ document.addEventListener("click",function(e){
  if(e.target.id==="clear"){state={g:"",ind:"",year:"",req:"",line:"",q:"",sel:state.sel};$("q").value="";if(built.map)refresh()}
 });
 $("q").addEventListener("input",function(){state.q=this.value.trim();if(built.map)renderMap()});
+syncBar();window.addEventListener("resize",syncBar);
 ensure("doc");
 /* 首屏畫好後閒置預載課程資料，點地圖頁籤時不必等 */
 if(window.requestIdleCallback)requestIdleCallback(function(){loadData()},{timeout:2500});
