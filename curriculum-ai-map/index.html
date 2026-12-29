@@ -23,11 +23,12 @@ button:focus-visible,input:focus-visible{outline:3px solid #e85d8a;outline-offse
 .fsbtn{border:2px solid var(--Dborder);background:#fff;border-radius:999px;padding:.15rem .8rem;font-weight:700;color:var(--D)}
 .fsbtn.on{background:var(--Dsoft);color:var(--D);border-color:var(--D);box-shadow:var(--shadow-sm)}
 .wrap{max-width:1460px;margin:0 auto;padding:1rem}
-.wrap.common{padding-bottom:.35rem}.wrap.main{padding-top:.35rem}
-h1{font-size:1.45em;line-height:1.35;margin:.15rem 0 .3rem;color:var(--plum)}
+.wrap.common{padding:.7rem 1rem .3rem}.wrap.main{padding-top:.35rem}
+h1{font-size:1.28em;line-height:1.35;margin:0 0 .4rem;color:var(--plum)}
 .lead{color:var(--mut);margin:.2rem 0 1rem}
-.brief{background:#fdf6fa;border:2px solid #f3dfe9;border-radius:16px;padding:.75rem 1rem;margin:.35rem 0 .2rem;box-shadow:var(--shadow-sm);font-size:.86em;line-height:1.65}
-.brief p{margin:.38rem 0;color:var(--ink)}
+.brief{background:#fdf6fa;border:2px solid #f3dfe9;border-radius:16px;padding:.65rem .95rem;margin:0;box-shadow:var(--shadow-sm);font-size:.8em;line-height:1.58}
+.brief p{margin:.3rem 0;color:var(--ink);break-inside:avoid}
+@media(min-width:1024px){.brief{columns:2;column-gap:2.2rem}}
 .brief p:first-child{margin-top:0}
 .brief p:last-child{margin-bottom:0}
 h2{font-size:1.35em;color:var(--plum);margin:1.8rem 0 .6rem;border-bottom:4px solid #f6c9d8;padding-bottom:.3rem;border-radius:2px}
@@ -196,7 +197,7 @@ a.syllink{display:inline-block;background:var(--Asoft);color:var(--A);border:2px
 <div class="topbar" id="topbar"><b>字體大小</b>
 <button class="fsbtn" data-fs="16">小</button><button class="fsbtn on" data-fs="18">中</button><button class="fsbtn" data-fs="21">大</button>
 <span class="sp"></span><span style="font-size:.88em;color:var(--mut)">國立高雄大學資訊管理學系・大學部課程表（114 學年度第 2 學期起入學全適用）</span></div>
-<div class="wrap common">
+<div class="wrap common" id="common">
 <h1>國立高雄大學資管系－課程與 AI 能力互動地圖</h1>
 <div class="brief">
 <p>人工智慧正在改變知識的生產方式，也改變專業人才被期待的模樣。當工具能即時生成答案、撰寫程式、分析資料，大學的角色不再只是傳授知識，而是培養學生在 AI 協作中仍能提出問題、作出判斷、承擔責任，成為值得信任的專業人才。</p>
@@ -489,8 +490,12 @@ function showTab(name){
  document.querySelectorAll(".tab[data-tab]").forEach(function(b){
   var on=b.dataset.tab===name;b.classList.toggle("on",on);b.setAttribute("aria-selected",on);
  });
- var t=$("tabs"),y=t.getBoundingClientRect().top+window.scrollY-$("topbar").offsetHeight;
+ /* 捲到頁籤列的原始位置（共同區下緣），讓新頁內容直接出現在頁籤下方；
+    不用 sticky 後的 getBoundingClientRect，否則頁籤黏住時算出目前捲動位置、畫面不動 */
+ var c=$("common"),y=c.offsetTop+c.offsetHeight-$("topbar").offsetHeight;
+ var de=document.documentElement;de.style.scrollBehavior="auto";
  window.scrollTo(0,Math.max(0,y));
+ requestAnimationFrame(function(){de.style.scrollBehavior=""});
 }
 function syncBar(){document.documentElement.style.setProperty("--barh",$("topbar").offsetHeight+"px")}
 function showGroup(g){
